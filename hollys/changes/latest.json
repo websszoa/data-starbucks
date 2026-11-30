@@ -1,10 +1,52 @@
 {
     "kind": "Korea Hollys Store Changes",
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "stores_count": 439,
-    "current_count": 439,
-    "added_count": 0,
+    "current_count": 440,
+    "added_count": 1,
     "removed_count": 0,
-    "added": [],
+    "added": [
+        {
+            "id": "1268",
+            "name": "목동하이페리온2차점",
+            "address": "서울시 양천구 오목로 300, 목동 현대 하이페리온2 205동 102호,201호",
+            "status": "영업중",
+            "since": "2026-11-30",
+            "draft": {
+                "id": "1268",
+                "name": "목동하이페리온2차점",
+                "address": "서울시 양천구 오목로 300, 목동 현대 하이페리온2 205동 102호,201호",
+                "directions": "지하철 5호선 오목교역 8번 출구에서 도보 약 5~6분",
+                "description": null,
+                "lat": 37.5248304,
+                "lng": 126.8700225,
+                "type": [],
+                "opened": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "02-2062-9001",
+                "services": [],
+                "parking": {
+                    "available": null,
+                    "fee": null,
+                    "location": null,
+                    "spaces": null,
+                    "condition": null,
+                    "method": null,
+                    "payment": null,
+                    "memo": null,
+                    "raw": null
+                },
+                "images": [
+                    "https://admin.hollys.co.kr/upload/branch/store_202611260758577510.jpg",
+                    "https://admin.hollys.co.kr/upload/branch/store_202611260758578821.jpg",
+                    "https://admin.hollys.co.kr/upload/branch/store_202611260758579972.jpg"
+                ]
+            }
+        }
+    ],
     "removed": []
 }
