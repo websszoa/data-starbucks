@@ -39,6 +39,30 @@ jobs:
         run: |
           python starbucks-changes.py
 
+      # 3-2. 새로 감지된 신규·폐점 매장이 있으면 메일 본문 준비 (커밋 전에 실행해 HEAD = 전날 결과와 비교)
+      - name: Prepare Store Change Mail
+        id: notify
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: |
+          python starbucks-notify.py
+
+      # 3-3. 메일 발송 (네이버 SMTP, 계정 정보는 저장소 Secrets 에 보관)
+      - name: Send Store Change Mail
+        if: ${{ !cancelled() && steps.notify.outputs.send == 'true' }}
+        continue-on-error: true
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.naver.com
+          server_port: 465
+          secure: true
+          username: ${{ secrets.MAIL_USERNAME }}
+          password: ${{ secrets.MAIL_PASSWORD }}
+          subject: ${{ steps.notify.outputs.subject }}
+          to: ${{ secrets.MAIL_TO }}
+          from: Starbucks Data <${{ secrets.MAIL_USERNAME }}>
+          body: file://mail_body.txt
+
       # 4. 생성된 데이터 파일 커밋
       - name: Commit changes
         if: ${{ !cancelled() }}
