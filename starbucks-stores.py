@@ -552,7 +552,7 @@ def write_json(path, data):
 STORE_TEMPLATE = {
     "id": None, "name": None, "address": None, "directions": None, "description": None,
     "lat": None, "lng": None,
-    "floors": None, "location": [], "type": [], "opened": None, "view": None,
+    "floors": None, "location": [], "type": [], "opened": None, "scale": None, "view": None,
     "seats": None, "smoking": None, "pet": None, "study": None, "phone": None,
     "services": [], "parking": None, "images": [],
 }
@@ -584,7 +584,10 @@ def normalize(store, drop=(), parking_keys=None):
             value = None
         result[key] = value if value is not None or default is None else default
     parking = store.get("parking") or {}
-    result["parking"] = {key: (parking.get(key) or None) for key in (parking_keys or PARKING_TEMPLATE)}
+    if isinstance(parking, list):  # 새 형식(직접 정리한 문자열 배열)은 그대로 둔다
+        result["parking"] = parking
+    else:
+        result["parking"] = {key: (parking.get(key) or None) for key in (parking_keys or PARKING_TEMPLATE)}
     for key, value in store.items():  # 템플릿에 없는 항목도 유지
         if key not in result and key not in drop:
             result[key] = value
@@ -743,7 +746,12 @@ def main():
             store, fields = build_store(slug, location_item, detail_by_code.get(location_item["code"]))
             # 자동 수집으로 얻기 어려워 사람이 조사해 넣은 값은 재생성해도 보존한다.
             old = previous_items.get(store["id"], {})
-            for field in ("seats", "study"):
+            if isinstance(old.get("parking"), list) or "space" in old:
+                # 새 형식으로 직접 정리한 매장은 손댄 내용을 통째로 보존한다.
+                stores[store["id"]] = old
+                region_of[store["id"]] = slug
+                continue
+            for field in ("seats", "study", "scale"):
                 if old.get(field) is not None:
                     store[field] = old[field]
             for field in ("floors", "view"):

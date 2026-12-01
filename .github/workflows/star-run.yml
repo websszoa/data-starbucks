@@ -32,6 +32,13 @@ jobs:
         run: |
           python starbucks-daily.py
 
+      # 3-0. 직접 관리하는 stores.json 형식 검사 (실패해도 수집·커밋은 계속 진행하고 Actions 에 표시만 한다)
+      - name: Validate stores.json
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: |
+          python starbucks-check.py
+
       # 3-1. stores.json(직접 관리)과 비교해 신규·폐점 매장 기록
       #      (3단계에서 일부 매장이 실패해도 이후 단계는 실행해 그날 데이터를 저장한다)
       - name: Check Store Changes
