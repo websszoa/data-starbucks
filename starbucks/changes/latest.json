@@ -1,12 +1,18 @@
 {
     "kind": "Korea Starbucks Store Changes",
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "stores_count": 2217,
-    "current_count": 2216,
+    "current_count": 2215,
     "added_count": 0,
-    "removed_count": 1,
+    "removed_count": 2,
     "added": [],
     "removed": [
+        {
+            "id": "3858",
+            "name": "신사역성일빌딩",
+            "address": "서울특별시 강남구 강남대로 584 (논현동)",
+            "since": "2026-12-03"
+        },
         {
             "id": "9760",
             "name": "종로관수",

@@ -1,7 +1,7 @@
 {
     "kind": "Korea Starbucks",
-    "date": "2026-12-01",
-    "total": 2216,
+    "date": "2026-12-03",
+    "total": 2215,
     "changed_regions": [
         "seoul"
     ],
@@ -9,8 +9,8 @@
         "seoul": {
             "name": "서울",
             "region_code": "01",
-            "count": 713,
-            "previous_count": 714,
+            "count": 712,
+            "previous_count": 713,
             "diff": -1,
             "changed": true
         },
