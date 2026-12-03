@@ -1,12 +1,76 @@
 {
     "kind": "Korea Starbucks Store Changes",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "stores_count": 2217,
-    "current_count": 2215,
-    "added_count": 0,
-    "removed_count": 2,
-    "added": [],
+    "current_count": 2214,
+    "added_count": 1,
+    "removed_count": 4,
+    "added": [
+        {
+            "id": "4256",
+            "name": "수원이목동DT",
+            "address": "경기도 수원시 장안구 서부로 2272 (이목동)",
+            "since": "2026-11-16",
+            "draft": {
+                "id": "4256",
+                "name": "수원이목동DT",
+                "address": "경기도 수원시 장안구 서부로 2272 (이목동)",
+                "directions": "대중교통 이용 시:\n수원역 - 일반버스 5, 301번 이용 후 이목동,장안STX칸 하차 도보 10분\n성균관대역 - 마을버스 2-5번 이용 후 장안힐스테이트후문 하차 도보 10분\n자차이용 시 : 수원버스터미널, 성균관대학교에서 북수원IC DT 서울, 안양방향으로 이어지는 메인대로변에 위치\n매장주소 - 경기도 수원시 장안구 서부로 2272",
+                "description": "Drive Thru의 편리함과 커피 한잔의 여유로움을 느낄 수 있는 여기는 수원이목동 DT점입니다.",
+                "lat": 37.3098936,
+                "lng": 126.9767454,
+                "type": [
+                    "DT"
+                ],
+                "opened": "2025-09-23",
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "현금없는매장",
+                    "딜리버스",
+                    "21시이후영업",
+                    "공기청정기",
+                    "장애인편의시설"
+                ],
+                "parking": {
+                    "available": "주차가능",
+                    "fee": "조건부무료",
+                    "location": "매장전면",
+                    "spaces": "21대",
+                    "condition": "1만원이상1시간무료, 최대4시간무료(최초30분무료)",
+                    "method": "초과 시 10분당 500원",
+                    "payment": "주차정산기에영수증하단바코드리딩",
+                    "memo": "장애인1대포함",
+                    "raw": "1. 주차가능\n2. 주차장위치-매장전면\n3. 주차가능대수-(장애인1대포함)21대\n4. 주차조건-1만원이상1시간무료, 10분당500원, 최대4시간무료(최초30분무료)\n5. 주차요금정산방법-주차정산기에영수증하단바코드리딩"
+                },
+                "images": [
+                    "https://www.starbucks.co.kr/upload/store/2025/09/4256_20250920035256_i5flf.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/09/4256_20250919044822_5pkqj.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/09/4256_20250920035516_0o5po.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/09/4256_20250920035732_z671d.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/09/4256_20250920035748_q6543.jpg"
+                ]
+            }
+        }
+    ],
     "removed": [
+        {
+            "id": 4256,
+            "name": "수원이목동DT",
+            "address": "경기도 수원시 장안구 서부로 2272 (이목동)",
+            "since": "2026-12-04"
+        },
+        {
+            "id": "3351",
+            "name": "서강광흥창역",
+            "address": "서울특별시 마포구 서강로 69 (창전동)",
+            "since": "2026-12-04"
+        },
         {
             "id": "3858",
             "name": "신사역성일빌딩",
