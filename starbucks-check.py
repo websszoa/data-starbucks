@@ -25,7 +25,7 @@ TEXT_LIST = "text_list"  # 문자열 배열 또는 null
 FIELDS = {
     "id": TEXT, "name": TEXT, "address": TEXT, "directions": TEXT, "description": TEXT,
     "lat": NUMBER, "lng": NUMBER,
-    "type": TEXT_LIST, "opened": TEXT, "scale": TEXT_LIST, "view": TEXT_LIST,
+    "type": TEXT_LIST, "opened": TEXT, "renewed": TEXT, "scale": TEXT_LIST, "view": TEXT_LIST,
     "seats": (TEXT, NUMBER), "smoking": TEXT, "pet": TEXT,
     "study": (TEXT, TEXT_LIST), "phone": TEXT, "services": TEXT_LIST,
     "parking": ("object", TEXT_LIST),  # 예전: {available, fee, ...} / 새 형식: 문자열 배열

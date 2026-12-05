@@ -751,7 +751,7 @@ def main():
                 stores[store["id"]] = old
                 region_of[store["id"]] = slug
                 continue
-            for field in ("seats", "study", "scale"):
+            for field in ("seats", "study", "scale", "renewed"):
                 if old.get(field) is not None:
                     store[field] = old[field]
             for field in ("floors", "view"):
