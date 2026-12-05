@@ -1,11 +1,105 @@
 {
     "kind": "Korea Starbucks Store Changes",
-    "date": "2026-12-04",
-    "stores_count": 2217,
-    "current_count": 2214,
-    "added_count": 1,
-    "removed_count": 4,
+    "date": "2026-12-05",
+    "stores_count": 2218,
+    "current_count": 2215,
+    "added_count": 9,
+    "removed_count": 12,
     "added": [
+        {
+            "id": "4906",
+            "name": "논현역이투데이",
+            "address": "서울특별시 강남구 강남대로 556 (논현동)",
+            "since": "2026-12-05",
+            "draft": {
+                "id": "4906",
+                "name": "논현역이투데이",
+                "address": "서울특별시 강남구 강남대로 556 (논현동)",
+                "directions": "논현역 9번 출구에서 7m",
+                "description": "바쁜 일상 속 커피 한 잔의 여유를 만나는",
+                "lat": 37.5119654,
+                "lng": 127.0214331,
+                "type": [],
+                "opened": "2026-12-22",
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "현금없는매장",
+                    "패스트서브",
+                    "지하철인접",
+                    "장애인편의시설",
+                    "위생등급인증"
+                ],
+                "parking": {
+                    "available": "주차불가능",
+                    "fee": null,
+                    "location": null,
+                    "spaces": null,
+                    "condition": null,
+                    "method": null,
+                    "payment": null,
+                    "memo": null,
+                    "raw": "주차불가"
+                },
+                "images": []
+            }
+        },
+        {
+            "id": "4363",
+            "name": "울산선암DT",
+            "address": "울산광역시 남구 두왕로 140 (선암동)",
+            "since": "2026-11-16",
+            "draft": {
+                "id": "4363",
+                "name": "울산선암DT",
+                "address": "울산광역시 남구 두왕로 140 (선암동)",
+                "directions": "(공업탑 방면) 115, 225, 513, 518, 725 등 탑승 후 '서광아파트 입구' 역 하차 후 도보 4분 거리 (길 건너편 매장 위치)\n(덕하 방면) 115, 225, 513, 518, 725 등 탑승 후 '서광아파트 입구'역 하차 후 도보 4분 거리",
+                "description": "바쁜 시간 속 커피 한잔의 여유와 Drive Thru의 차별화된 디지털 감동 서비스를 느낄 수 있는 울산선암DT점입니다.",
+                "lat": 35.5157012,
+                "lng": 129.3100445,
+                "type": [
+                    "DT"
+                ],
+                "opened": null,
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "현금없는매장",
+                    "21시이후영업",
+                    "전기차충전",
+                    "장애인편의시설"
+                ],
+                "parking": {
+                    "available": "주차가능",
+                    "fee": "조건부무료",
+                    "location": "매장후면",
+                    "spaces": "50대 이상",
+                    "condition": "1만원 이상 구매 시 3시간 무료",
+                    "method": "초과 시 10분당 500원",
+                    "payment": null,
+                    "memo": "일 최대 주차 4시간 가능",
+                    "raw": "1.주차가능\n2.주차장위치: 매장후면\n3.주차가능대수: 50대 이상\n4.주차조건: 조건부 무료 (1만원 이상 구매 시 3시간 무료), 초과 시 10분당 500원, 일 최대 주차 4시간 가능"
+                },
+                "images": [
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4363_20250423054945_akt83.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4363_20250423055052_u78so.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4363_20250423055307_6hvey.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4363_20250423055514_2hwov.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4363_20250423055707_pj5sm.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4363_20250422012816_hgrp2.jpg"
+                ]
+            }
+        },
         {
             "id": "4256",
             "name": "수원이목동DT",
@@ -56,14 +150,374 @@
                     "https://www.starbucks.co.kr/upload/store/2025/09/4256_20250920035748_q6543.jpg"
                 ]
             }
+        },
+        {
+            "id": "4427",
+            "name": "서여주IC DT",
+            "address": "경기도 여주시 세종대왕면 중부대로 2685",
+            "since": "2026-11-16",
+            "draft": {
+                "id": "4427",
+                "name": "서여주IC DT",
+                "address": "경기도 여주시 세종대왕면 중부대로 2685",
+                "directions": "대중교통 이용시 :\n1. 여주종합터미널 인근 버스정류장에서 111번 버스 승차\n2. 백석지기.여주장례식장 정류장에서 하차\n3. 명품조경 방면으로 직진 (도보 4분소요)\n자차 이용시 :\n1. 여주종합터미널 출발 시 성남이천로,서여주IC 방면 3.7km\n2. 서울 출발 시 성남이천로 이용 , 3번국도 부발교차로에서 7km앞 유턴 후 1km 앞 목적지 도착",
+                "description": "Drive Thru 의 편리한 이용과 별장같이 힐링 가능한 스타벅스 서여주IC DT 점 입니다.",
+                "lat": 37.2981353,
+                "lng": 127.6029336,
+                "type": [
+                    "DT"
+                ],
+                "opened": "2024-05-29",
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "21시이후영업",
+                    "공기청정기",
+                    "전기차충전",
+                    "장애인편의시설",
+                    "위생등급인증"
+                ],
+                "parking": {
+                    "available": "주차가능",
+                    "fee": "조건부무료",
+                    "location": "매장 정문 정면 스타벅스 전용 주차장",
+                    "spaces": "35대",
+                    "condition": "영수증 1만원 이상 4시간 무료",
+                    "method": null,
+                    "payment": "정산기(파트너에게 꼬리주차영수증 요청해주세요)",
+                    "memo": "장애인 전용 2대, 전기차 충전 2대 포함",
+                    "raw": "1. 주차가능\n2. 주차장 위치 : 매장 정문 정면 스타벅스 전용 주차장\n3. 주차 가능대수 -35대 (장애인 전용 2대, 전기차 충전 2대 포함)\n4. 주차조건 -조건부무료 (영수증 1만원 이상 4시간 무료)\n5. 주차요금정산방법-정산기(파트너에게 꼬리주차영수증 요청해주세요)"
+                },
+                "images": [
+                    "https://www.starbucks.co.kr/upload/store/2024/05/[4427]_20240528081811_kvtkp.PNG",
+                    "https://www.starbucks.co.kr/upload/store/2024/05/[4427]_20240528101552_7uq2a.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2024/05/[4427]_20240528101709_zoqm6.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2024/05/[4427]_20240528101813_6p8no.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2024/05/[4427]_20240528102023_16454.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2024/06/[4427]_20240612045701_ezynj.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2024/06/[4427]_20240614030940_qlr2y.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2024/06/[4427]_20240617125125_k0nt5.jpg"
+                ]
+            }
+        },
+        {
+            "id": "4091",
+            "name": "더북한산",
+            "address": "서울특별시 은평구 대서문길 24-11 (진관동)",
+            "since": "2026-11-16",
+            "draft": {
+                "id": "4091",
+                "name": "더북한산",
+                "address": "서울특별시 은평구 대서문길 24-11 (진관동)",
+                "directions": "- 구파발역 2번 출구에서 간선 704번, 경기버스 34번 이용하여 북한산성입구 정거장 하차 도보 7분\n- 주차장 외 구역에 주차 시 과태료가 부과될 가능성이 있습니다. 스타벅스 주차장 및 국립공원 공용주차장(유료) 등을 이용 부탁드립니다.\n- 매장 내 엘리베이터 없음",
+                "description": null,
+                "lat": 37.6554577,
+                "lng": 126.9475564,
+                "type": [],
+                "opened": "2023-02-15",
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "현금없는매장",
+                    "공기청정기",
+                    "장애인편의시설"
+                ],
+                "parking": {
+                    "available": "주차가능",
+                    "fee": "조건부무료",
+                    "location": "매장 앞 스타벅스 전용 주차장",
+                    "spaces": "53대",
+                    "condition": "매장 방문 영수증 1만원이상 1시간지원, 2만원이상 2시간지원 일최대 2시간",
+                    "method": "초과 시 10분당 300원",
+                    "payment": "실내, 실외 주차정산기 이용(영수증 주차 꼬리표로 무료주차 등록 가능. 사이렌 오더 이용 고객은 전자영수증 하단 주차할인 바코드 이용)",
+                    "memo": "무료주차30분 / 영수증 1개 당 최대 차량 2대 적용 / 영수증 최대2개까지 합산 가능 / 주변 유료주차장 이용 시 스타벅스 주차할인 불가",
+                    "raw": "1. 주차가능\n2. 주차장 위치 - 매장 앞 스타벅스 전용 주차장\n3. 주차가능대수: 53대\n4. 주차조건(무료주차30분, 매장 방문 영수증 1만원이상 1시간지원, 2만원이상 2시간지원 일최대 2시간, 이후 10분당 300원. 영수증 1개 당 최대 차량 2대 적용, 영수증 최대2개까지 합산 가능)\n5. 주차요금 정산방법 - 실내, 실외 주차정산기 이용(영수증 주차 꼬리표로 무료주차 등록 가능. 사이렌 오더 이용 고객은 전자영수증 하단 주차할인 바코드 이용)\n6. 주변 유료주차장 이용 시 스타벅스 주차할인 불가"
+                },
+                "images": [
+                    "https://www.starbucks.co.kr/upload/store/2023/02/[4091]_20230208122159_4d44x.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2023/02/[4091]_20230215065551_3wp6p.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2023/02/[4091]_20230215064325_a6mxf.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2023/02/[4091]_20230215064351_3izsc.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2023/02/[4091]_20230215064824_0utz2.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2023/02/[4091]_20230215064859_ekmne.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2023/02/[4091]_20230215065006_9n5i1.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2023/02/[4091]_20230215065100_942mg.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2023/02/[4091]_20230215065138_18evw.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2023/02/[4091]_20230215065157_z6au4.jpg"
+                ]
+            }
+        },
+        {
+            "id": "3755",
+            "name": "남양주삼패",
+            "address": "경기도 남양주시 경강로 384 (삼패동)1-2층 옥탑",
+            "since": "2026-11-16",
+            "draft": {
+                "id": "3755",
+                "name": "남양주삼패",
+                "address": "경기도 남양주시 경강로 384 (삼패동)1-2층 옥탑",
+                "directions": "경의중앙선 덕소역 1번출구 => 길 건너 덕소역 버스정류장에서 166-1번/1700번/168번 승차 => 삼패사거리, 평구마을 하차",
+                "description": "멋진 한강 풍경과 향긋한 커피가 있는 남양주삼패점입니다.",
+                "lat": 37.5919506,
+                "lng": 127.1995568,
+                "type": [],
+                "opened": "2021-09-16",
+                "scale": null,
+                "view": [
+                    "강"
+                ],
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "현금없는매장",
+                    "딜리버스",
+                    "21시이후영업",
+                    "공기청정기"
+                ],
+                "parking": {
+                    "available": "주차가능",
+                    "fee": "무료",
+                    "location": "건물 옆면 외부",
+                    "spaces": "9대",
+                    "condition": "한강공원삼패지구 주차장 주차 후 도보이동 가능(최초 1시간 무료)",
+                    "method": "초과 시 10분당 200원",
+                    "payment": null,
+                    "memo": "일 최대 5,000원 / 20시까지 운영",
+                    "raw": "1. 주차가능\n2. 주차장 위치 - 건물 옆면 외부\n3. 주차가능대수 - 9대\n4. 주차조건 - 무료\n5. 한강공원삼패지구 주차장 주차 후 도보이동 가능(최초 1시간 무료, 10분당 200원, 일 최대 5,000원, 20시까지 운영)"
+                },
+                "images": [
+                    "https://www.starbucks.co.kr/upload/store/2025/07/3755_20250708030702_yvcdy.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/07/3755_20250708030711_z6m3y.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/07/3755_20250708030717_b8o2z.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/07/3755_20250708030722_mz1zh.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/07/3755_20250708030728_d5p1z.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/07/3755_20250708030734_10ov5.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/07/3755_20250708030739_dlx9k.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2025/07/3755_20250708030745_5091r.jpg"
+                ]
+            }
+        },
+        {
+            "id": "4073",
+            "name": "남부순환로방배DT",
+            "address": "서울특별시 서초구 남부순환로 2230 (방배동)",
+            "since": "2026-11-16",
+            "draft": {
+                "id": "4073",
+                "name": "남부순환로방배DT",
+                "address": "서울특별시 서초구 남부순환로 2230 (방배동)",
+                "directions": "남부순환로 예술의전당 방면의 벤츠 방배 서비스센터 옆 Drive Thru 매장",
+                "description": "도심속 Drive Thru의 편리함과 커피 한 잔의 여유로움을 느낄 수 있는 남부순환로방배DT 점입니다.",
+                "lat": 37.4732569,
+                "lng": 126.9960094,
+                "type": [
+                    "DT"
+                ],
+                "opened": "2025-04-18",
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "현금없는매장",
+                    "딜리버스",
+                    "21시이후영업",
+                    "장애인편의시설"
+                ],
+                "parking": {
+                    "available": "주차불가능",
+                    "fee": null,
+                    "location": null,
+                    "spaces": null,
+                    "condition": null,
+                    "method": null,
+                    "payment": null,
+                    "memo": null,
+                    "raw": "주차불가능"
+                },
+                "images": [
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092749_3bjok.GIF",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092859_yry97.GIF",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092905_03gia.GIF",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092755_maw1g.GIF",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092803_5rxgv.GIF",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092809_si73d.GIF",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092816_j5cdi.GIF",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092827_5zcea.GIF",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092835_jirn7.GIF",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092841_wt37y.GIF",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092851_94pmv.GIF"
+                ]
+            }
+        },
+        {
+            "id": "4657",
+            "name": "나주금성관",
+            "address": "전남광주통합특별시 나주시 금성관길 4 (중앙동)",
+            "since": "2026-11-16",
+            "draft": {
+                "id": "4657",
+                "name": "나주금성관",
+                "address": "전남광주통합특별시 나주시 금성관길 4 (중앙동)",
+                "directions": "전라남도 나주시 금성관길4 금성관길 4-1 (중앙동) 나주 금성관 정문 앞 공터 맞은편",
+                "description": "환영합니다. 한 잔의 음료, 한 분의 고객에게 정성을 다하는 스타벅스 나주금성관점 입니다.",
+                "lat": 35.0319855,
+                "lng": 126.7169729,
+                "type": [],
+                "opened": null,
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "현금없는매장",
+                    "딜리버스",
+                    "패스트서브",
+                    "장애인편의시설"
+                ],
+                "parking": {
+                    "available": null,
+                    "fee": null,
+                    "location": null,
+                    "spaces": null,
+                    "condition": null,
+                    "method": null,
+                    "payment": null,
+                    "memo": null,
+                    "raw": null
+                },
+                "images": [
+                    "https://www.starbucks.co.kr/upload/store/2026/04/4657_20260427095554_q7yvk.jpg"
+                ]
+            }
+        },
+        {
+            "id": "4395",
+            "name": "계룡대실DT",
+            "address": "충청남도 계룡시 계룡대로 239 (금암동)",
+            "since": "2026-11-16",
+            "draft": {
+                "id": "4395",
+                "name": "계룡대실DT",
+                "address": "충청남도 계룡시 계룡대로 239 (금암동)",
+                "directions": "계룡고등학교 앞(도보 3분, 200m)",
+                "description": "대실지구의 편안한 휴식공간",
+                "lat": 36.268265,
+                "lng": 127.2596001,
+                "type": [
+                    "DT"
+                ],
+                "opened": null,
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "딜리버스",
+                    "21시이후영업",
+                    "공기청정기",
+                    "장애인편의시설"
+                ],
+                "parking": {
+                    "available": "주차가능",
+                    "fee": "무료",
+                    "location": "매장 전면",
+                    "spaces": "16대",
+                    "condition": null,
+                    "method": null,
+                    "payment": null,
+                    "memo": "장애인1대 포함",
+                    "raw": "1. 주차가능\n2. 주차장 위치-매장 전면\n3. 주차가능대수-16대(장애인1대 포함)\n4. 주차조건-무료"
+                },
+                "images": [
+                    "https://www.starbucks.co.kr/upload/store/2024/01/[4395]_20240112020401_trmcf.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2024/01/[4395]_20240112020224_5zvn5.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2024/01/[4395]_20240112020415_44r2k.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2024/01/[4395]_20240109035711_t08p8.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2024/01/[4395]_20240112020423_6ya9t.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2024/01/[4395]_20240112020433_kj81v.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2024/01/[4395]_20240112020444_g0wr6.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2024/01/[4395]_20240112020503_fmkpy.jpg"
+                ]
+            }
         }
     ],
     "removed": [
         {
+            "id": 4363,
+            "name": "울산선암DT",
+            "address": "울산광역시 남구 두왕로 140 (선암동)",
+            "since": "2026-12-05"
+        },
+        {
             "id": 4256,
             "name": "수원이목동DT",
             "address": "경기도 수원시 장안구 서부로 2272 (이목동)",
-            "since": "2026-12-04"
+            "since": "2026-12-05"
+        },
+        {
+            "id": 4427,
+            "name": "서여주IC DT",
+            "address": "경기도 여주시 세종대왕면 중부대로 2685 (번도리)",
+            "since": "2026-12-05"
+        },
+        {
+            "id": 4491,
+            "name": "목포해안로",
+            "address": "전남광주통합특별시 목포시 해안로 92 (서산동)",
+            "since": "2026-12-05"
+        },
+        {
+            "id": 4091,
+            "name": "더북한산",
+            "address": "서울특별시 은평구 대서문길 24-11 (진관동)",
+            "since": "2026-12-05"
+        },
+        {
+            "id": 3755,
+            "name": "남양주삼패",
+            "address": "경기도 남양주시 경강로 384 (삼패동)",
+            "since": "2026-12-05"
+        },
+        {
+            "id": 4073,
+            "name": "남부순환로방배DT",
+            "address": "서울특별시 서초구 남부순환로 2230 (방배동)",
+            "since": "2026-12-05"
+        },
+        {
+            "id": 4657,
+            "name": "나주금성관",
+            "address": "전남광주통합특별시 나주시 금성관길 4 (중앙동)",
+            "since": "2026-12-05"
+        },
+        {
+            "id": 4395,
+            "name": "계룡대실DT",
+            "address": "충청남도 계룡시 계룡대로 239 (금암동)",
+            "since": "2026-12-05"
         },
         {
             "id": "3351",
