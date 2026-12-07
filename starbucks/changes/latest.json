@@ -1,11 +1,58 @@
 {
     "kind": "Korea Starbucks Store Changes",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "stores_count": 2218,
-    "current_count": 2215,
-    "added_count": 9,
+    "current_count": 2216,
+    "added_count": 10,
     "removed_count": 12,
     "added": [
+        {
+            "id": "4881",
+            "name": "종로평창북악",
+            "address": "서울특별시 종로구 평창문화로 169 (평창동) 2층",
+            "since": "2026-12-07",
+            "draft": {
+                "id": "4881",
+                "name": "종로평창북악",
+                "address": "서울특별시 종로구 평창문화로 169 (평창동) 2층",
+                "directions": "1. 자차 이용시 북악터널에서 종로평창동방향으로300m. 북악정 건물 2층 2.\n2. 버스 이용시 110A, 163, 1020, 1711, 7211, 8111 이용. 평창동삼성아파트 또는 롯데아파트역에서 하차",
+                "description": "북악산의 고즈넉한 정취와 커피의 향기가 어우러지는 공간, 일상 속 여유를 만나는 종로평창북악점입니다.",
+                "lat": 37.6111875,
+                "lng": 126.9779522,
+                "type": [],
+                "opened": "2026-12-08",
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "현금없는매장",
+                    "21시이후영업",
+                    "패스트서브",
+                    "공기청정기"
+                ],
+                "parking": {
+                    "available": "주차가능",
+                    "fee": "조건부무료",
+                    "location": "입점건물 지하 2층",
+                    "spaces": "16대",
+                    "condition": "1만원 이상 1시간 무료",
+                    "method": null,
+                    "payment": "영수증 하단 주차꼬리표로 주차정산기에서 할인적용",
+                    "memo": "이후 5천원 당 30분 할인 추가적용",
+                    "raw": "1. 주차가능\n2. 주차장위치 : 입점건물 지하 2층\n3. 주차가능대수 : 16대\n4. 주차조건 : 조건부 무료 (1만원 이상 1시간 무료, 이후 5천원 당 30분 할인 추가적용)\n5. 주차요금 정산방법 : 영수증 하단 주차꼬리표로 주차정산기에서 할인적용"
+                },
+                "images": [
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4881_20261206085402_sfl7p.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4881_20261204035349_uvcha.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4881_20261204035357_xhqmt.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4881_20261204035408_u7ywb.jpg"
+                ]
+            }
+        },
         {
             "id": "4906",
             "name": "논현역이투데이",
@@ -353,8 +400,8 @@
                 },
                 "images": [
                     "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092749_3bjok.GIF",
-                    "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092859_yry97.GIF",
                     "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092905_03gia.GIF",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092859_yry97.GIF",
                     "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092755_maw1g.GIF",
                     "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092803_5rxgv.GIF",
                     "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092809_si73d.GIF",
@@ -469,55 +516,55 @@
             "id": 4363,
             "name": "울산선암DT",
             "address": "울산광역시 남구 두왕로 140 (선암동)",
-            "since": "2026-12-06"
+            "since": "2026-12-07"
         },
         {
             "id": 4256,
             "name": "수원이목동DT",
             "address": "경기도 수원시 장안구 서부로 2272 (이목동)",
-            "since": "2026-12-06"
+            "since": "2026-12-07"
         },
         {
             "id": 4427,
             "name": "서여주IC DT",
             "address": "경기도 여주시 세종대왕면 중부대로 2685 (번도리)",
-            "since": "2026-12-06"
+            "since": "2026-12-07"
         },
         {
             "id": 4491,
             "name": "목포해안로",
             "address": "전남광주통합특별시 목포시 해안로 92 (서산동)",
-            "since": "2026-12-06"
+            "since": "2026-12-07"
         },
         {
             "id": 4091,
             "name": "더북한산",
             "address": "서울특별시 은평구 대서문길 24-11 (진관동)",
-            "since": "2026-12-06"
+            "since": "2026-12-07"
         },
         {
             "id": 3755,
             "name": "남양주삼패",
             "address": "경기도 남양주시 경강로 384 (삼패동)",
-            "since": "2026-12-06"
+            "since": "2026-12-07"
         },
         {
             "id": 4073,
             "name": "남부순환로방배DT",
             "address": "서울특별시 서초구 남부순환로 2230 (방배동)",
-            "since": "2026-12-06"
+            "since": "2026-12-07"
         },
         {
             "id": 4657,
             "name": "나주금성관",
             "address": "전남광주통합특별시 나주시 금성관길 4 (중앙동)",
-            "since": "2026-12-06"
+            "since": "2026-12-07"
         },
         {
             "id": 4395,
             "name": "계룡대실DT",
             "address": "충청남도 계룡시 계룡대로 239 (금암동)",
-            "since": "2026-12-06"
+            "since": "2026-12-07"
         },
         {
             "id": "3351",
