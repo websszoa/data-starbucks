@@ -1,8 +1,8 @@
 {
     "kind": "Korea Hollys",
-    "date": "2026-11-30",
-    "source_count": 440,
-    "count": 440,
+    "date": "2026-12-08",
+    "source_count": 437,
+    "count": 437,
     "failed_count": 0,
     "errors": [],
     "item": [
@@ -32,7 +32,7 @@
             "region": "서울 양천구",
             "address": "서울시 양천구 오목로 300, 목동 현대 하이페리온2 205동 102호,201호",
             "directions": "지하철 5호선 오목교역 8번 출구에서 도보 약 5~6분",
-            "phone": "02-2062-9001",
+            "phone": "070-4651-5714",
             "hours": [
                 "07:00~22:00"
             ],
@@ -67,6 +67,25 @@
                 "https://admin.hollys.co.kr/upload/branch/store_202609160836010551.jpg",
                 "https://admin.hollys.co.kr/upload/branch/store_202609160836011202.png"
             ]
+        },
+        {
+            "id": "1266",
+            "name": "(하)만남의광장점",
+            "status": "영업중",
+            "region": "서울 서초구",
+            "address": "서울특별시 서초구 양재대로12길 73-71 (만남의광장)",
+            "directions": "경부고속도로 하행선 만남의광장휴게소",
+            "phone": "",
+            "hours": [
+                "07:00~19:00"
+            ],
+            "services": [
+                "주차"
+            ],
+            "parking": "무료주차",
+            "latitude": "37.460139815739474",
+            "longitude": "127.04192266502547",
+            "images": []
         },
         {
             "id": "1264",
@@ -1224,7 +1243,7 @@
             "directions": ".",
             "phone": "070-4277-6756",
             "hours": [
-                "월-금 10:00 ~ 23:00 / 토-일10:00 ~ 24:00 (11/25,26 휴점)"
+                "월-금 10:00 ~ 23:00 / 토-일10:00 ~ 24:00"
             ],
             "services": [
                 "테라스"
@@ -2195,7 +2214,8 @@
             "directions": "평촌역 1번출구에서 직진 후, 좌회전 키넥스 옆",
             "phone": "031-385-3400",
             "hours": [
-                "월~토 06~01 일 06~24"
+                "월~토 06~01 일 06~24",
+                "주차는 7층만 가능하며, 4천원이상 구매 시, 3시간 무료입니다."
             ],
             "services": [
                 "테라스",
@@ -5018,7 +5038,8 @@
             "directions": "우정읍 복지센터에서 조암방면",
             "phone": "031-358-3567",
             "hours": [
-                "09:00~22:00"
+                "월 ~ 일 : 10 ~ 21",
+                "토 ~ 일 : 09 ~ 21"
             ],
             "services": [
                 "테라스",
@@ -6405,7 +6426,7 @@
             "directions": "보라매병원 희망관 1층",
             "phone": "02-831-3085",
             "hours": [
-                "평일 06:30 ~ 22:00 주말,공휴일 07:00~ 20:00, 11/13(금) 06:30 ~ 21:00"
+                "평일 06:30 ~ 22:00 주말,공휴일 07:00~ 20:00, 12/04(금) 06:30 ~ 21:00"
             ],
             "services": [
                 "주차"
@@ -6800,7 +6821,7 @@
             "directions": "월곶포구 앞 사거리에 위치",
             "phone": "031-404-7966",
             "hours": [
-                "월~목 : 09 ~23:30 금~토 : 09 ~24 일 09 ~ 23"
+                "일~목 : 09 ~23:00 금~토 : 09 ~23:30"
             ],
             "services": [
                 "주차"
@@ -6903,9 +6924,9 @@
             "latitude": "35.822003363509005",
             "longitude": "127.08562966801928",
             "images": [
-                "https://admin.hollys.co.kr/upload/branch/store_202511271048125620.png",
-                "https://admin.hollys.co.kr/upload/branch/store_202511271048126301.png",
-                "https://admin.hollys.co.kr/upload/branch/store_202511271048126872.png"
+                "https://admin.hollys.co.kr/upload/branch/store_202612020253223080.png",
+                "https://admin.hollys.co.kr/upload/branch/store_202612020253223801.png",
+                "https://admin.hollys.co.kr/upload/branch/store_202612020253224472.png"
             ]
         },
         {
@@ -7040,29 +7061,6 @@
             "longitude": "126.9993207438541",
             "images": [
                 "https://admin.hollys.co.kr/upload/branch/store_201906200251018210.JPG"
-            ]
-        },
-        {
-            "id": "610",
-            "name": "구로디지털뉴스테이점",
-            "status": "영업중",
-            "region": "서울 영등포구",
-            "address": "서울시 영등포구 시흥대로 595 104~5호",
-            "directions": ".",
-            "phone": "070-7547-4100",
-            "hours": [
-                "월~금 08:00-21:00 /토,일09:00-21:00 ****"
-            ],
-            "services": [
-                "주차"
-            ],
-            "parking": "유료주차",
-            "latitude": "37.48608032497927",
-            "longitude": "126.90345296523891",
-            "images": [
-                "https://admin.hollys.co.kr/upload/branch/store_202108240412030710.PNG",
-                "https://admin.hollys.co.kr/upload/branch/store_202501070459540610.png",
-                "https://admin.hollys.co.kr/upload/branch/store_202501070459541361.png"
             ]
         },
         {
@@ -8088,27 +8086,6 @@
                 "https://admin.hollys.co.kr/upload/branch/store_201603140955501950.jpg",
                 "https://admin.hollys.co.kr/upload/branch/store_201603140955501961.jpg",
                 "https://admin.hollys.co.kr/upload/branch/store_201603161139145480.jpg"
-            ]
-        },
-        {
-            "id": "364",
-            "name": "(상)군위휴게소점",
-            "status": "영업중",
-            "region": "대구 군위군",
-            "address": "대구광역시 군위군 군위읍 경북대로 4084 부산방향",
-            "directions": "군위휴게소 부산방향",
-            "phone": "054-383-6114",
-            "hours": [
-                "08:00 ~ 20:00"
-            ],
-            "services": [
-                "주차"
-            ],
-            "parking": "무료주차",
-            "latitude": "36.2644926",
-            "longitude": "128.57653000000005",
-            "images": [
-                "https://admin.hollys.co.kr/upload/branch/store_201903270725244960.jpg"
             ]
         },
         {
@@ -9215,12 +9192,12 @@
             "id": "114",
             "name": "역삼스타점",
             "status": "영업중",
-            "region": "서울",
+            "region": "서울 강남구",
             "address": "서울특별시 강남구 테헤란로26길 12, 1층 (역삼동 736-56) 할리스",
             "directions": ".",
             "phone": "02-501-4142",
             "hours": [
-                "월 8:00~22:00 / 화~금 8:00~22:30 ,토~일/공휴일 11:00~20:00 **"
+                "월~금 8:00~23:00 ,토~일/공휴일 11:00~20:00 **"
             ],
             "services": [],
             "parking": "",
@@ -9504,29 +9481,6 @@
             ]
         },
         {
-            "id": "70",
-            "name": "창원상남점",
-            "status": "영업중",
-            "region": "경남 창원시 성산구",
-            "address": "경상남도 창원시 성산구 마디미로31번길 3 (상남동 상남동 18-9) 할리스",
-            "directions": "상남시장 동문 맞은편 우측 방향 블록 30m",
-            "phone": "055-261-5955",
-            "hours": [
-                "월-목 10:30~22:30 금-토 10:00~24:30 일 10:00~23:00"
-            ],
-            "services": [
-                "흡연시설"
-            ],
-            "parking": "",
-            "latitude": "35.22150250000001",
-            "longitude": "128.68447119999996",
-            "images": [
-                "https://admin.hollys.co.kr/upload/branch/store_201509180923057440.jpg",
-                "https://admin.hollys.co.kr/upload/branch/store_201509180923057451.jpg",
-                "https://admin.hollys.co.kr/upload/branch/store_201509180923057452.jpg"
-            ]
-        },
-        {
             "id": "69",
             "name": "배명사거리점",
             "status": "영업중",
@@ -9616,29 +9570,6 @@
                 "https://admin.hollys.co.kr/upload/branch/IMG_4879_671.JPG",
                 "https://admin.hollys.co.kr/upload/branch/IMG_4876_671.JPG",
                 "https://admin.hollys.co.kr/upload/branch/IMG_4856_671.JPG"
-            ]
-        },
-        {
-            "id": "50",
-            "name": "부산경성대점",
-            "status": "영업중",
-            "region": "부산 남구",
-            "address": "부산광역시 남구 용소로 7, 청라빌딩 2~3층 (대연동 56-8) 할리스",
-            "directions": "경성대.부경대역 3번출구에서 부경대학교 방향 70M 코너 청라빌딩 2~3층",
-            "phone": "051-611-6893",
-            "hours": [
-                "월-일 10:00~22:00"
-            ],
-            "services": [
-                "흡연시설"
-            ],
-            "parking": "",
-            "latitude": "35.1366819",
-            "longitude": "129.10063630000002",
-            "images": [
-                "https://admin.hollys.co.kr/upload/branch/store_201503171018281350.jpg",
-                "https://admin.hollys.co.kr/upload/branch/store_201503171018281351.jpg",
-                "https://admin.hollys.co.kr/upload/branch/store_201503171018281352.jpg"
             ]
         },
         {

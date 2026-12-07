@@ -1,10 +1,10 @@
 {
     "kind": "Korea Hollys Store Changes",
-    "date": "2026-11-30",
+    "date": "2026-12-08",
     "stores_count": 439,
-    "current_count": 440,
-    "added_count": 1,
-    "removed_count": 0,
+    "current_count": 437,
+    "added_count": 2,
+    "removed_count": 4,
     "added": [
         {
             "id": "1268",
@@ -22,12 +22,13 @@
                 "lng": 126.8700225,
                 "type": [],
                 "opened": null,
+                "scale": null,
                 "view": null,
                 "seats": null,
                 "smoking": "금지",
                 "pet": "금지",
                 "study": null,
-                "phone": "02-2062-9001",
+                "phone": "070-4651-5714",
                 "services": [],
                 "parking": {
                     "available": null,
@@ -46,7 +47,70 @@
                     "https://admin.hollys.co.kr/upload/branch/store_202611260758579972.jpg"
                 ]
             }
+        },
+        {
+            "id": "1266",
+            "name": "(하)만남의광장점",
+            "address": "서울특별시 서초구 양재대로12길 73-71 (만남의광장)",
+            "status": "영업중",
+            "since": "2026-12-08",
+            "draft": {
+                "id": "1266",
+                "name": "(하)만남의광장점",
+                "address": "서울특별시 서초구 양재대로12길 73-71 (만남의광장)",
+                "directions": "경부고속도로 하행선 만남의광장휴게소",
+                "description": null,
+                "lat": 37.4601398,
+                "lng": 127.0419227,
+                "type": [],
+                "opened": null,
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": null,
+                "services": [],
+                "parking": {
+                    "available": "주차가능",
+                    "fee": "무료",
+                    "location": null,
+                    "spaces": null,
+                    "condition": null,
+                    "method": null,
+                    "payment": null,
+                    "memo": null,
+                    "raw": "무료주차"
+                },
+                "images": []
+            }
         }
     ],
-    "removed": []
+    "removed": [
+        {
+            "id": "610",
+            "name": "구로디지털뉴스테이점",
+            "address": "서울시 영등포구 시흥대로 595 104~5호",
+            "since": "2026-12-08"
+        },
+        {
+            "id": "364",
+            "name": "(상)군위휴게소점",
+            "address": "대구광역시 군위군 군위읍 경북대로 4084 부산방향",
+            "since": "2026-12-08"
+        },
+        {
+            "id": "70",
+            "name": "창원상남점",
+            "address": "경상남도 창원시 성산구 마디미로31번길 3 (상남동 상남동 18-9) 할리스",
+            "since": "2026-12-08"
+        },
+        {
+            "id": "50",
+            "name": "부산경성대점",
+            "address": "부산광역시 남구 용소로 7, 청라빌딩 2~3층 (대연동 56-8) 할리스",
+            "since": "2026-12-08"
+        }
+    ]
 }
