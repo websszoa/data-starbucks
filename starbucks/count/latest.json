@@ -1,19 +1,17 @@
 {
     "kind": "Korea Starbucks",
-    "date": "2026-12-09",
-    "total": 2218,
+    "date": "2026-12-10",
+    "total": 2217,
     "changed_regions": [
-        "seoul",
-        "incheon",
-        "gyeongnam"
+        "seoul"
     ],
     "regions": {
         "seoul": {
             "name": "서울",
             "region_code": "01",
-            "count": 714,
-            "previous_count": 713,
-            "diff": 1,
+            "count": 713,
+            "previous_count": 714,
+            "diff": -1,
             "changed": true
         },
         "gyeonggi": {
@@ -60,9 +58,9 @@
             "name": "인천",
             "region_code": "07",
             "count": 103,
-            "previous_count": 102,
-            "diff": 1,
-            "changed": true
+            "previous_count": 103,
+            "diff": 0,
+            "changed": false
         },
         "gangwon": {
             "name": "강원",
@@ -76,9 +74,9 @@
             "name": "경남",
             "region_code": "10",
             "count": 83,
-            "previous_count": 82,
-            "diff": 1,
-            "changed": true
+            "previous_count": 83,
+            "diff": 0,
+            "changed": false
         },
         "gyeongbuk": {
             "name": "경북",
