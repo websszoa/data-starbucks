@@ -1,10 +1,10 @@
 {
     "kind": "Korea Starbucks Store Changes",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "stores_count": 2218,
-    "current_count": 2217,
+    "current_count": 2216,
     "added_count": 14,
-    "removed_count": 15,
+    "removed_count": 16,
     "added": [
         {
             "id": "4896",
@@ -17,8 +17,8 @@
                 "address": "서울특별시 종로구 대학로 129 (명륜4가) 1~2층",
                 "directions": "혜화역 3번출구 도보 3분",
                 "description": "대학로의 예술과 일상 사이, 커피로 여유를 채우는 곳 스타벅스 혜화역점입니다.",
-                "lat": 37.58,
-                "lng": 127.0,
+                "lat": 37.5826953,
+                "lng": 127.0015139,
                 "type": [],
                 "opened": "2026-12-16",
                 "scale": null,
@@ -588,8 +588,8 @@
                 },
                 "images": [
                     "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092749_3bjok.GIF",
-                    "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092859_yry97.GIF",
                     "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092905_03gia.GIF",
+                    "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092859_yry97.GIF",
                     "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092755_maw1g.GIF",
                     "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092803_5rxgv.GIF",
                     "https://www.starbucks.co.kr/upload/store/2025/04/4073_20250417092809_si73d.GIF",
@@ -701,63 +701,69 @@
     ],
     "removed": [
         {
+            "id": "3948",
+            "name": "자양이마트",
+            "address": "서울특별시 광진구 아차산로 272 (자양동) 지하1층",
+            "since": "2026-12-12"
+        },
+        {
             "id": 4363,
             "name": "울산선암DT",
             "address": "울산광역시 남구 두왕로 140 (선암동)",
-            "since": "2026-12-11"
+            "since": "2026-12-12"
         },
         {
             "id": 4256,
             "name": "수원이목동DT",
             "address": "경기도 수원시 장안구 서부로 2272 (이목동)",
-            "since": "2026-12-11"
+            "since": "2026-12-12"
         },
         {
             "id": 4427,
             "name": "서여주IC DT",
             "address": "경기도 여주시 세종대왕면 중부대로 2685 (번도리)",
-            "since": "2026-12-11"
+            "since": "2026-12-12"
         },
         {
             "id": 4491,
             "name": "목포해안로",
             "address": "전남광주통합특별시 목포시 해안로 92 (서산동)",
-            "since": "2026-12-11"
+            "since": "2026-12-12"
         },
         {
             "id": 4091,
             "name": "더북한산",
             "address": "서울특별시 은평구 대서문길 24-11 (진관동)",
-            "since": "2026-12-11"
+            "since": "2026-12-12"
         },
         {
             "id": 3755,
             "name": "남양주삼패",
             "address": "경기도 남양주시 경강로 384 (삼패동)",
-            "since": "2026-12-11"
+            "since": "2026-12-12"
         },
         {
             "id": 4073,
             "name": "남부순환로방배DT",
             "address": "서울특별시 서초구 남부순환로 2230 (방배동)",
-            "since": "2026-12-11"
+            "since": "2026-12-12"
         },
         {
             "id": 4657,
             "name": "나주금성관",
             "address": "전남광주통합특별시 나주시 금성관길 4 (중앙동)",
-            "since": "2026-12-11"
-        },
-        {
-            "id": "9236",
-            "name": "광화문",
-            "address": "서울특별시 종로구 세종대로 167 (세종로)",
-            "since": "2026-12-11"
+            "since": "2026-12-12"
         },
         {
             "id": 4395,
             "name": "계룡대실DT",
             "address": "충청남도 계룡시 계룡대로 239 (금암동)",
+            "since": "2026-12-12"
+        },
+        {
+            "id": "9236",
+            "name": "광화문",
+            "address": "서울특별시 종로구 세종대로 167 (세종로)",
             "since": "2026-12-11"
         },
         {
