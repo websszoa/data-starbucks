@@ -1,11 +1,94 @@
 {
     "kind": "Korea Starbucks Store Changes",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "stores_count": 2218,
-    "current_count": 2216,
-    "added_count": 14,
+    "current_count": 2218,
+    "added_count": 16,
     "removed_count": 16,
     "added": [
+        {
+            "id": "4180",
+            "name": "창원감계",
+            "address": "경상남도 창원시 의창구 북면 감계로 361",
+            "since": "2026-12-13",
+            "draft": {
+                "id": "4180",
+                "name": "창원감계",
+                "address": "경상남도 창원시 의창구 북면 감계로 361",
+                "directions": "창원 감계 힐스테이트 2차 아파트 방면 회전교차로",
+                "description": "바쁜 일상속 향긋한 커피 한잔의 여유와 편안함을 즐길수 있는 스타벅스 창원감계점 입니다.",
+                "lat": 35.3026765,
+                "lng": 128.6006731,
+                "type": [],
+                "opened": "2026-12-15",
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "현금없는매장",
+                    "패스트서브"
+                ],
+                "parking": {
+                    "available": "주차가능",
+                    "fee": "무료",
+                    "location": "매장 전면",
+                    "spaces": "14대",
+                    "condition": null,
+                    "method": null,
+                    "payment": null,
+                    "memo": "장애인 1대포함",
+                    "raw": "1. 주차가능\n2. 주차장 위치 - 매장 전면\n3. 주차가능대수 - (장애인 1대포함) 14대\n4. 주차조건 -무료"
+                },
+                "images": [
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4180_20261212083252_68ivh.jpg"
+                ]
+            }
+        },
+        {
+            "id": "4890",
+            "name": "스타필드마켓광명소하",
+            "address": "경기도 광명시 소하로 97 (소하동) 2층",
+            "since": "2026-12-13",
+            "draft": {
+                "id": "4890",
+                "name": "스타필드마켓광명소하",
+                "address": "경기도 광명시 소하로 97 (소하동) 2층",
+                "directions": "스타필드마켓광명소하점 2층 북그라운드 앞 위치",
+                "description": "새로운 공간, 스타필드마켓에서 한 잔의 여유를 즐길 수 있습니다.",
+                "lat": 37.4466589,
+                "lng": 126.8845654,
+                "type": [],
+                "opened": "2026-12-17",
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "장애인편의시설"
+                ],
+                "parking": {
+                    "available": "주차가능",
+                    "fee": null,
+                    "location": "스타필드마켓 4~9F",
+                    "spaces": "500대 이상",
+                    "condition": null,
+                    "method": null,
+                    "payment": null,
+                    "memo": null,
+                    "raw": "1. 주차가능\n2. 주차장 위치-스타필드마켓 4~9F\n3. 주차가능대수-500대 이상\n4. 주차조건-\n5. 주차요금정산방법-"
+                },
+                "images": [
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4890_20261212042524_8bs58.png"
+                ]
+            }
+        },
         {
             "id": "4896",
             "name": "혜화역",
@@ -126,6 +209,7 @@
                 "phone": "1522-3232",
                 "services": [
                     "현금없는매장",
+                    "딜리버스",
                     "21시이후영업",
                     "패스트서브"
                 ],
@@ -141,7 +225,10 @@
                     "raw": "1. 주차가능\n2. 주차장위치 : 매장 전면\n3. 주차가능대수 : 3대\n4. 주차조건 - 무료\n(건물 공용사용/주차공간 협소)"
                 },
                 "images": [
-                    "https://www.starbucks.co.kr/upload/store/2026/12/4876_20261208061558_b5w78.jpg"
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4876_20261210091139_6hft7.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4876_20261210091408_kcy65.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4876_20261210091415_uh1jm.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4876_20261210091422_4lwzf.jpg"
                 ]
             }
         },
@@ -527,11 +614,11 @@
                     "fee": "무료",
                     "location": "건물 옆면 외부",
                     "spaces": "9대",
-                    "condition": "한강공원삼패지구 주차장 주차 후 도보이동 가능(최초 1시간 무료)",
-                    "method": "초과 시 10분당 200원",
+                    "condition": null,
+                    "method": null,
                     "payment": null,
-                    "memo": "일 최대 5,000원 / 20시까지 운영",
-                    "raw": "1. 주차가능\n2. 주차장 위치 - 건물 옆면 외부\n3. 주차가능대수 - 9대\n4. 주차조건 - 무료\n5. 한강공원삼패지구 주차장 주차 후 도보이동 가능(최초 1시간 무료, 10분당 200원, 일 최대 5,000원, 20시까지 운영)"
+                    "memo": null,
+                    "raw": "1. 주차가능\n2. 주차장 위치 - 건물 옆면 외부\n3. 주차가능대수 - 9대\n4. 주차조건 - 무료"
                 },
                 "images": [
                     "https://www.starbucks.co.kr/upload/store/2025/07/3755_20250708030702_yvcdy.jpg",
@@ -701,63 +788,63 @@
     ],
     "removed": [
         {
-            "id": "3948",
-            "name": "자양이마트",
-            "address": "서울특별시 광진구 아차산로 272 (자양동) 지하1층",
-            "since": "2026-12-12"
-        },
-        {
             "id": 4363,
             "name": "울산선암DT",
             "address": "울산광역시 남구 두왕로 140 (선암동)",
-            "since": "2026-12-12"
+            "since": "2026-12-13"
         },
         {
             "id": 4256,
             "name": "수원이목동DT",
             "address": "경기도 수원시 장안구 서부로 2272 (이목동)",
-            "since": "2026-12-12"
+            "since": "2026-12-13"
         },
         {
             "id": 4427,
             "name": "서여주IC DT",
             "address": "경기도 여주시 세종대왕면 중부대로 2685 (번도리)",
-            "since": "2026-12-12"
+            "since": "2026-12-13"
         },
         {
             "id": 4491,
             "name": "목포해안로",
             "address": "전남광주통합특별시 목포시 해안로 92 (서산동)",
-            "since": "2026-12-12"
+            "since": "2026-12-13"
         },
         {
             "id": 4091,
             "name": "더북한산",
             "address": "서울특별시 은평구 대서문길 24-11 (진관동)",
-            "since": "2026-12-12"
+            "since": "2026-12-13"
         },
         {
             "id": 3755,
             "name": "남양주삼패",
             "address": "경기도 남양주시 경강로 384 (삼패동)",
-            "since": "2026-12-12"
+            "since": "2026-12-13"
         },
         {
             "id": 4073,
             "name": "남부순환로방배DT",
             "address": "서울특별시 서초구 남부순환로 2230 (방배동)",
-            "since": "2026-12-12"
+            "since": "2026-12-13"
         },
         {
             "id": 4657,
             "name": "나주금성관",
             "address": "전남광주통합특별시 나주시 금성관길 4 (중앙동)",
-            "since": "2026-12-12"
+            "since": "2026-12-13"
         },
         {
             "id": 4395,
             "name": "계룡대실DT",
             "address": "충청남도 계룡시 계룡대로 239 (금암동)",
+            "since": "2026-12-13"
+        },
+        {
+            "id": "3948",
+            "name": "자양이마트",
+            "address": "서울특별시 광진구 아차산로 272 (자양동) 지하1층",
             "since": "2026-12-12"
         },
         {
