@@ -1,10 +1,10 @@
 {
     "kind": "Korea Starbucks",
-    "date": "2026-11-16",
+    "date": "2026-12-16",
     "location": "충북(chungbuk)",
     "region_code": "15",
-    "source_count": 42,
-    "count": 42,
+    "source_count": 43,
+    "count": 43,
     "failed_count": 0,
     "errors": [],
     "item": [
@@ -14,9 +14,11 @@
             "name": "충북증평",
             "description": "편안한 공간, 향기로운 커피로 증평의 새로운 휴양지가 되어 줄 스타벅스 충북증평점입니다. ",
             "address": "충청북도 증평군 증평읍 광장로 40 ",
-            "parking": "1. 주차가능\n2. 주차장 위치 - 매장 후면\n3. 주차가능대수 - (장애인 1대 포함)12대\n4. 주차조건 -10분당 500원, 1만원 이상 구매 시 1시간 추가적용 (차량 2대까지 적용가능), 카드로만 정산가능, 무료회차시간 30분",
+            "parking": "1. 주차가능\n2. 주차장 위치 - 매장 후면\n3. 주차가능대수 - (장애인 1대 포함)12대\n4. 주차조건 - 무료주차 30분 초과 시 10분당 500원, 1만원 이상 구매 시 1시간 추가적용 (초과 시 추가요금 발생 / 카드 정산만 가능)\n5. 주차요금 정산방법 _ 파트너에게 문의해주세요.",
             "directions": "증평 군립도서관 맞은편",
             "phone": "1522-3232",
+            "latitude": "36.78909776404766",
+            "longitude": "127.57886554327386",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -33,20 +35,41 @@
                 "https://www.starbucks.co.kr/upload/store/2022/04/[3674]_20220406023740_ksuk7.png",
                 "https://www.starbucks.co.kr/upload/store/2022/10/[3674]_20221015113846_hbkzn.jpg",
                 "https://www.starbucks.co.kr/upload/store/2022/10/[3674]_20221015114048_yl8hd.jpg",
-                "https://www.starbucks.co.kr/upload/store/2022/04/[3674]_20220406023809_cbr64.jpg",
                 "https://www.starbucks.co.kr/upload/store/2022/10/[3674]_20221015113943_6bk27.jpg",
                 "https://www.starbucks.co.kr/upload/store/2022/04/[3674]_20220406023837_9hoy1.jpg",
                 "https://www.starbucks.co.kr/upload/store/2022/04/[3674]_20220406023905_vnwk1.jpg",
-                "https://www.starbucks.co.kr/upload/store/2019/08/[3674]_20190829051954_yw4ud.jpg"
+                "https://www.starbucks.co.kr/upload/store/2019/08/[3674]_20190829051954_yw4ud.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3674_20261118061432_4fj4h.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-21:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T64",
+                "T65",
+                "T69",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -58,6 +81,8 @@
             "parking": "1.주차가능\n2.주차장위치-매장 전면\n3.주차가능대수-(장애인 1대 포함) 6대\n4.주차조건-무료",
             "directions": "롯데시네마 청주용암점에서 용암농협 사거리 방면 100m거리에 위치",
             "phone": "1522-3232",
+            "latitude": "36.6075093197585",
+            "longitude": "127.503947108122",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -78,13 +103,34 @@
                 "https://www.starbucks.co.kr/upload/store/2026/10/3618_20261022030008_nqn6t.jpg"
             ],
             "hours": [
-                "16일 월요일 06:30-22:00",
-                "17일 화요일 06:30-22:00",
-                "18일 수요일 06:30-22:00",
-                "19일 목요일 06:30-22:00",
-                "20일 금요일 06:30-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 06:30-22:00",
+                "17일 목요일 06:30-22:00",
+                "18일 금요일 06:30-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 06:30-22:00",
+                "22일 화요일 06:30-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T01",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -96,6 +142,8 @@
             "parking": "1.주차가능\n2.주차장위치-매장 측면\n3.주차가능대수-8대\n4.주차조건-무료",
             "directions": "명암저수지에서 금천동 방면 산성로 우측 (부영 5단지 건너편) 단독 건물에 위치",
             "phone": "1522-3232",
+            "latitude": "36.634172",
+            "longitude": "127.50511",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -119,13 +167,36 @@
                 "https://www.starbucks.co.kr/upload/store/2024/05/[3440]_20240513115818_5d2nx.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P03",
+                "P04",
+                "P90",
+                "T01",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -137,6 +208,8 @@
             "parking": "1.주차가능\n2.주차장위치-입점건물 지하1층(주차타워형)\n3.주차가능대수-(장애인 1대 포함) 41대\n4.주차조건-조건부 무료 (영수증 지참시, 1시간 무료주차)\n5.주차정산방법-출차시 관리인에게 영수증 제시",
             "directions": "홈플러스 청주성안점 후문 맞은편 1층",
             "phone": "1522-3232",
+            "latitude": "36.635373",
+            "longitude": "127.486041",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -158,13 +231,34 @@
                 "https://www.starbucks.co.kr/upload/store/2021/11/[9713]_20211123113333_phht9.jpg"
             ],
             "hours": [
-                "16일 월요일 08:00-22:00",
-                "17일 화요일 08:00-22:00",
-                "18일 수요일 08:00-22:00",
-                "19일 목요일 08:00-22:00",
-                "20일 금요일 08:00-22:00",
-                "21일 토요일 09:00-22:00",
-                "22일 일요일 09:00-22:00"
+                "16일 수요일 08:00-22:00",
+                "17일 목요일 08:00-22:00",
+                "18일 금요일 08:00-22:00",
+                "19일 토요일 09:00-22:00",
+                "20일 일요일 09:00-20:00",
+                "21일 월요일 08:00-22:00",
+                "22일 화요일 08:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "Z9999"
             ]
         },
         {
@@ -176,6 +270,8 @@
             "parking": "1. 주차가능\n2. 주차장 위치 - 나보나스퀘어 건물 지하 주차장\n3. 주차가능대수 - 50대이상\n4. 주차조건 - 스타벅스 이용 시 1시간 무료 적용, 카드 결제만 가능 (현금 불가)",
             "directions": "충북도청 정문 맞은편 나보나스퀘어 1층",
             "phone": "1522-3232",
+            "latitude": "36.634368538924704",
+            "longitude": "127.49085453208995",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -198,13 +294,36 @@
                 "https://www.starbucks.co.kr/upload/store/2023/10/[4484]_20231004060617_vg1id.jpg"
             ],
             "hours": [
-                "16일 월요일 07:30-22:00",
-                "17일 화요일 07:30-22:00",
-                "18일 수요일 07:30-22:00",
-                "19일 목요일 07:30-22:00",
-                "20일 금요일 07:30-22:00",
-                "21일 토요일 08:00-22:00",
-                "22일 일요일 08:00-22:00"
+                "16일 수요일 07:30-22:00",
+                "17일 목요일 07:30-22:00",
+                "18일 금요일 07:30-22:00",
+                "19일 토요일 08:00-22:00",
+                "20일 일요일 08:00-21:00",
+                "21일 월요일 07:30-22:00",
+                "22일 화요일 07:30-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T64",
+                "T65",
+                "T69",
+                "T71",
+                "Z9999"
             ]
         },
         {
@@ -216,6 +335,8 @@
             "parking": "1. 주차가능\n2. 주차장 위치 - 건물 지하\n3. 주차가능대수 - 64대\n4. 주차조건 - 스타벅스 이용 고객님에 한해 무료(2시간이내)",
             "directions": "새늘디아망 빌딩 1층 롯데리아 옆",
             "phone": "1522-3232",
+            "latitude": "36.6154896",
+            "longitude": "127.5164368",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -237,13 +358,35 @@
                 "https://www.starbucks.co.kr/upload/store/2023/09/[4471]_20230907122727_fzuf4.jpg"
             ],
             "hours": [
-                "16일 월요일 07:30-22:00",
-                "17일 화요일 07:30-22:00",
-                "18일 수요일 07:30-22:00",
-                "19일 목요일 07:30-22:00",
-                "20일 금요일 07:30-22:00",
-                "21일 토요일 07:30-22:00",
-                "22일 일요일 07:30-22:00"
+                "16일 수요일 07:30-22:00",
+                "17일 목요일 07:30-22:00",
+                "18일 금요일 07:30-22:00",
+                "19일 토요일 07:30-22:00",
+                "20일 일요일 07:30-22:00",
+                "21일 월요일 07:30-22:00",
+                "22일 화요일 07:30-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "T05",
+                "T08",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T64",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -252,9 +395,11 @@
             "name": "충주호암DT",
             "description": "충주 최고의 여유와 낭만을 즐길 수 있는 충주호암DT점 입니다.",
             "address": "충청북도 충주시 중원대로 3245 (호암동)",
-            "parking": "1.주차가능\n2.주차장위치-매장 전면\n3.주차가능대수-24대 (장애인 2대 포함)\n4.주차조건- 최초무료 30분(이후10분당 500원) / 1만원 이상 구매시 1시간 무료(최대 4시간까지 가능)",
+            "parking": "1. 주차가능\n2. 주차장위치-매장 전면\n3. 주차가능대수-24대 (장애인 2대 포함)\n4. 주차조건- 최초무료 30분(이후10분당 500원) / 1만원 이상 구매시 1시간 무료(카드 정산만 가능)\n5. 5. 주차요금 정산방법 _ 파트너에게 문의해주세요.",
             "directions": "호암사거리에서 수안보/문경방면으로 300m 대로변에 있습니다. (충주MBC 맞은편)",
             "phone": "1522-3232",
+            "latitude": "36.95897692587527",
+            "longitude": "127.92364691779367",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -267,24 +412,45 @@
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon19.png"
             ],
             "images": [
-                "https://www.starbucks.co.kr/upload/store/2026/11/3750_20261115022329_hhfai.png",
-                "https://www.starbucks.co.kr/upload/store/2026/11/3750_20261115022338_w7rh7.png",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3750_20261119035811_ogt74.png",
                 "https://www.starbucks.co.kr/upload/store/2022/02/[3750]_20220209104353_7ntwk.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/04/3750_20260429121536_962a4.jpg",
-                "https://www.starbucks.co.kr/upload/store/2019/12/[3750]_20191219014946_91hub.jpg",
-                "https://www.starbucks.co.kr/upload/store/2019/12/[3750]_20191219014942_rj0hx.jpg",
-                "https://www.starbucks.co.kr/upload/store/2019/12/[3750]_20191223083239_b3gah.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/04/3750_20260429121606_fc3zy.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/04/3750_20260429121612_9igem.jpg"
+                "https://www.starbucks.co.kr/upload/store/2026/11/3750_20261119040235_jnv30.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3750_20261119040457_bviuv.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3750_20261119040605_7zbb0.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3750_20261119040614_7owf3.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3750_20261119040656_zaqm0.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T01",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "T76",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -293,9 +459,11 @@
             "name": "충주시청DT",
             "description": "도심 속 휴식을 즐길 수 있는 충주지역 첫 번째 Drive Thru매장입니다.",
             "address": "충청북도 충주시 국원대로 208-1 (금릉동)",
-            "parking": "1.주차가능\n2.주차장위치-매장 측면\n3.주차가능대수-11대 (장애인 1대 포함)\n4.주차조건-무료",
+            "parking": "1.주차가능\n2.주차장위치-매장 측면\n3.주차가능대수-11대 (장애인 1대 포함)\n4.주차조건 - 무료 (만차 시, 맞은편 주차장 무료 이용가능)",
             "directions": "국원대로 두진 아파트 방면 충주시청 버스 정류장 바로 앞 ",
             "phone": "1522-3232",
+            "latitude": "36.99011210425766",
+            "longitude": "127.92864831398995",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -307,22 +475,42 @@
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon19.png"
             ],
             "images": [
-                "https://www.starbucks.co.kr/upload/store/2026/05/3441_20260529042747_s9x8u.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3441_20261121075824_5f4g4.png",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3441_20261121080003_26sn1.png",
                 "https://www.starbucks.co.kr/upload/store/2026/05/3441_20260529042754_l74qc.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/05/3441_20260529042759_y7xbq.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/05/3441_20260529042804_acuw6.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/05/3441_20260531090353_sjl29.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/05/3441_20260531090359_h7zhn.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/05/3441_20260531090404_b6ddf.jpg"
+                "https://www.starbucks.co.kr/upload/store/2026/05/3441_20260531090404_b6ddf.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3441_20261121122929_gmzr7.png"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-21:30",
+                "17일 목요일 07:00-21:30",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 07:00-21:30",
+                "22일 화요일 07:00-21:30"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T01",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T34",
+                "T36",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -331,9 +519,11 @@
             "name": "충주터미널",
             "description": "충주의 관문에서 처음 만나는 스타벅스! 쇼핑, 여행, 그리고 한잔의 여유. 여러분의 일상과 함께 합니다~",
             "address": "충청북도 충주시 봉계13길 2 (봉방동)",
-            "parking": "1.주차가능\n2.주차장위치_매장 측면\n3.주차가능대수_14대 (장애인 1대 포함)\n4.주차조건_최초무료 30분(이후10분당 500원) / 1만원이상 구매시 1시간 무료_일 최대 4시간 무료 가능",
+            "parking": "1.주차가능\n2.주차장위치_매장 후면\n3.주차가능대수_14대 (장애인 1대 포함)\n4.주차조건_최초무료 30분(이후10분당 500원) / 1만원이상 구매시 1시간 30분 무료 (무료조건 초과 시, 비용발생)\n5. 주차요금 정산방법 _ 파트너에게 문의해주세요",
             "directions": "충주터미널(롯데마트) 맞은편에 위치하고 있습니다.",
             "phone": "1522-3232",
+            "latitude": "36.98068593523566",
+            "longitude": "127.91516575876267",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -349,21 +539,44 @@
             ],
             "images": [
                 "https://www.starbucks.co.kr/upload/store/2026/04/3444_20260430093020_c8aup.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/04/3444_20260430093502_r3i5m.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/04/3444_20260430094555_rbw0g.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3444_20261122063045_dlfyr.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3444_20261122063104_5sy1r.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/04/3444_20260430094622_yau4e.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/04/3444_20260430094002_u19q9.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/04/3444_20260430094021_5pegw.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/10/3444_20261006011432_r9r63.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P60",
+                "P90",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "T76",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -375,6 +588,8 @@
             "parking": "1.주차불가능 ",
             "directions": "충주실내체육관에서 금봉대로 방면 전방 100미터 사거리 왼쪽",
             "phone": "1522-3232",
+            "latitude": "36.982721",
+            "longitude": "127.939889",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -387,20 +602,38 @@
             ],
             "images": [
                 "https://www.starbucks.co.kr/upload/store/2025/04/9790_20250408104108_7uplz.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/9790_20261121102244_tpd0y.jpg",
                 "https://www.starbucks.co.kr/upload/store/2025/04/9790_20250407013547_pbwjb.jpg",
-                "https://www.starbucks.co.kr/upload/store/2025/04/9790_20250407013851_of2bm.jpg",
                 "https://www.starbucks.co.kr/upload/store/2025/04/9790_20250407014143_rd905.jpg",
-                "https://www.starbucks.co.kr/upload/store/2025/04/9790_20250408104250_789cr.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/04/9790_20260429122237_smdsf.jpg"
+                "https://www.starbucks.co.kr/upload/store/2025/04/9790_20250408104250_789cr.jpg"
             ],
             "hours": [
-                "16일 월요일 07:30-21:00",
-                "17일 화요일 07:30-21:00",
-                "18일 수요일 07:30-21:00",
-                "19일 목요일 07:30-21:00",
-                "20일 금요일 07:30-22:00",
-                "21일 토요일 07:30-22:00",
-                "22일 일요일 07:30-21:00"
+                "16일 수요일 07:30-21:00",
+                "17일 목요일 07:30-21:00",
+                "18일 금요일 07:30-21:30",
+                "19일 토요일 07:30-21:30",
+                "20일 일요일 07:30-21:00",
+                "21일 월요일 07:30-21:00",
+                "22일 화요일 07:30-21:00"
+            ],
+            "theme_codes": [
+                "P90",
+                "T02",
+                "T05",
+                "T08",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T36",
+                "T43",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "T76",
+                "WHCROAD"
             ]
         },
         {
@@ -412,6 +645,8 @@
             "parking": "1. 매장전면 주차가능\n2. 주차가능대수 : 24대(장애인 주차구역 1대 포함)\n3. 무료주차",
             "directions": "남산등산로 입구에서 안림사거리 방면으로 약 300m (안림동 농협하나로마트 앞)",
             "phone": "1522-3232",
+            "latitude": "36.966967415787884",
+            "longitude": "127.94732759548142",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -425,22 +660,46 @@
             ],
             "images": [
                 "https://www.starbucks.co.kr/upload/store/2026/05/4118_20260509081503_r0jfc.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/05/4118_20260509081513_kkh7p.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/05/4118_20260509081519_qjx4h.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/05/4118_20260509081532_j28t3.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4118_20261119123237_8thdi.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4118_20261117082842_ada2n.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4118_20261117082848_aedpq.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/05/4118_20260509081541_jjtmf.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/05/4118_20260509081548_lb7pm.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/05/4118_20260509081554_b1n3s.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/05/4118_20260509081601_u1y05.jpg"
+                "https://www.starbucks.co.kr/upload/store/2026/11/4118_20261117082855_v8n2c.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/05/4118_20260509081601_u1y05.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4118_20261117082902_vwmep.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-21:30",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T01",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -449,9 +708,11 @@
             "name": "충북혁신도시",
             "description": "도심 속 휴식을 즐길 수 있는 충북혁신도시의 첫번째 매장입니다.",
             "address": "충청북도 음성군 맹동면 원중로 1416 ",
-            "parking": "1. 주차가능\n2.주차장위치- 건물 지하주차장\n3. 주차가능대수- (장애인2대포함) 26대\n4. 주차조건- 스타벅스 이용고객님에 한해 무료(1시간이내)",
+            "parking": "1. 주차가능\n2. 주차장위치 - 건물 지하주차장\n3. 주차가능대수 - (장애인2대포함) 26대\n4. 주차조건 - 무료 _ 지하 건물 주차장 이용가능 (매우복잡)",
             "directions": "한국가스안전공사 본사라인 대로변에 위치",
             "phone": "1522-3232",
+            "latitude": "36.90871152906995",
+            "longitude": "127.5429718136213",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -466,22 +727,44 @@
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon19.png"
             ],
             "images": [
-                "https://www.starbucks.co.kr/upload/store/2021/11/[3971]_20211122015007_rqqsl.jpg",
-                "https://www.starbucks.co.kr/upload/store/2021/11/[3971]_20211122015011_4x2ya.jpg",
-                "https://www.starbucks.co.kr/upload/store/2021/11/[3971]_20211122015015_fbbmh.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3971_20261119033445_3dvmf.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3971_20261119033506_g5ei8.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3971_20261121114607_y41iy.jpg",
                 "https://www.starbucks.co.kr/upload/store/2021/11/[3971]_20211122015019_2ehcj.jpg",
-                "https://www.starbucks.co.kr/upload/store/2021/11/[3971]_20211122015023_pchdv.jpg",
-                "https://www.starbucks.co.kr/upload/store/2021/11/[3971]_20211122015026_ofyl6.jpg",
-                "https://www.starbucks.co.kr/upload/store/2021/11/[3971]_20211122015030_o0nuv.jpg"
+                "https://www.starbucks.co.kr/upload/store/2026/11/3971_20261121114650_5jzt1.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3971_20261121114705_n9yz8.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T64",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -490,9 +773,11 @@
             "name": "제천DT",
             "description": "안녕하세요.제천 지역의 첫 Drive Thru 매장. 언제나 편안하고 고객에게 행복을 드리는 스타벅스 제천DT점 입니다.",
             "address": "충청북도 제천시 의림대로 181 (중앙로2가)",
-            "parking": "1.주차가능\n2.주차장위치-매장 후면\n3.주차가능대수-20대 (장애인 2대 포함)\n4.주차조건- 최초무료 30분(이후10분당 500원) / 1만원 이상 구매시 1시간 무료(최대 4시간까지 가능)",
+            "parking": "1. 주차가능\n2. 주차장위치-매장 후면\n3. 주차가능대수-20대 (장애인 2대 포함)\n4. 주차조건- 최초무료 30분(이후10분당 500원) / 1만원 이상 구매시 1:30분 무료이용 가능 (초과 시 추가 비용발생)\n5. 주차요금 정산방법 _ 파트너에게 문의해주세요.",
             "directions": "중앙교차로에서 세명대학교, 의림지 방면으로 300M 거리 좌측 건물입니다.",
             "phone": "1522-3232",
+            "latitude": "37.14375193082497",
+            "longitude": "128.21318841415066",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -506,21 +791,44 @@
             ],
             "images": [
                 "https://www.starbucks.co.kr/upload/store/2026/05/3461_20260509024428_441mp.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3461_20261122084416_d8yk4.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/05/3461_20260509024328_9oe1k.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/05/3461_20260509024627_ctxge.png",
                 "https://www.starbucks.co.kr/upload/store/2026/05/3461_20260509025556_iq78m.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/05/3461_20260509030105_u5r7t.PNG",
                 "https://www.starbucks.co.kr/upload/store/2018/09/[3461]_20180903055302_qb23l.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/05/3461_20260509030001_1fsmp.jpg"
+                "https://www.starbucks.co.kr/upload/store/2026/05/3461_20260509030001_1fsmp.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/3461_20261122084446_a1c35.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T01",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -529,9 +837,11 @@
             "name": "제천하소DT",
             "description": "잠시 머물다 가고 싶은 새로운 휴식공간, 스타벅스 제천하소DT점 입니다.",
             "address": "충청북도 제천시 용두대로 55 (하소동)",
-            "parking": "1. 주차가능\n2. 매장 전면 주차불가하며 매장 뒤쪽 주차장 이용(장애인 주차구역은 매장 전면에 위치)\n3. 주차가능 대수 : 16대(장애인 주차구역 1대 포함)\n4. 주차조건- 최초무료 30분(이후10분당 500원) / 1만원 이상 구매시 1시간 무료(최대 4시간까지 가능)",
-            "directions": "제천경찰서에서 롯데마트 방면으로 약 300m / 주차장은 매장 도착진전 골목으로 진입하셔야 합니다.",
+            "parking": "1. 주차가능\n2. 주차가능 위치 : 매장 후면 주차가능 (장애인 주차구역은 매장 전면 위치)\n3. 주차가능 대수 : 16대 (장애인 주차구역 1대 포함)\n4. 주차조건- 최초무료 30분(이후10분당 500원) / 1만원 이상 구매시 1시간 무료 (카드 정산만 가능)\n5. 주차요금 정산방법 _ 파트너에게 문의해주세요.",
+            "directions": "제천경찰서에서 롯데마트 방면으로 약 300m / 주차장은 매장 후면 골목으로 진입하셔야 합니다.",
             "phone": "1522-3232",
+            "latitude": "37.1358712235011",
+            "longitude": "128.19916123148488",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -543,22 +853,46 @@
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon19.png"
             ],
             "images": [
-                "https://www.starbucks.co.kr/upload/store/2023/11/[4308]_20231122031644_ikzsx.jpg",
-                "https://www.starbucks.co.kr/upload/store/2023/11/[4308]_20231121102047_cgkyz.jpg",
-                "https://www.starbucks.co.kr/upload/store/2023/11/[4308]_20231121102058_jhz3j.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4308_20261121044647_4z48s.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4308_20261121045506_d61ff.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4308_20261121045645_ld9dz.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4308_20261121045722_i504p.jpg",
                 "https://www.starbucks.co.kr/upload/store/2023/11/[4308]_20231121102107_gih8t.jpg",
-                "https://www.starbucks.co.kr/upload/store/2023/11/[4308]_20231121102117_cuye7.jpg",
-                "https://www.starbucks.co.kr/upload/store/2023/11/[4308]_20231121102126_sl2g1.jpg",
-                "https://www.starbucks.co.kr/upload/store/2023/11/[4308]_20231122031701_dvfum.jpg"
+                "https://www.starbucks.co.kr/upload/store/2023/11/[4308]_20231121102047_cgkyz.jpg",
+                "https://www.starbucks.co.kr/upload/store/2023/11/[4308]_20231122031701_dvfum.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4308_20261121050123_28eey.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-21:30",
+                "19일 토요일 07:00-21:30",
+                "20일 일요일 07:00-21:30",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "T01",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T63",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -567,9 +901,11 @@
             "name": "제천장락DT",
             "description": "아름다운 자연풍경을 느낄 수 있는 마음 편한 곳",
             "address": "충청북도 제천시 내토로 824 (장락동)",
-            "parking": "1.주차가능\n2.주차장위치-매장 전면\n3.주차가능대수-20대 (장애인 1대 포함)\n4.주차조건- 최초무료 30분(이후10분당 500원) / 1만원 이상 구매시 1시간 무료(최대 4시간까지 가능)",
+            "parking": "1. 주차가능\n2. 주차장위치  -매장 측면\n3. 주차가능대수 - 20대 (장애인 1대 포함)\n4. 주차조건 - 최초무료 30분(이후10분당 500원) / 1만원 이상 구매시 1시간 무료 (카드 정산만 가능)\n5. 주차요금 정산방법 _ 파트너에게 문의해주세요.",
             "directions": "내토중학교에서 장락삼거리 방향에 위치100m이내 거리",
             "phone": "1522-3232",
+            "latitude": "37.149280943631545",
+            "longitude": "128.2264066671523",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -581,24 +917,47 @@
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon19.png"
             ],
             "images": [
-                "https://www.starbucks.co.kr/upload/store/2024/08/[4418]_20240819034002_gjx84.jpg",
-                "https://www.starbucks.co.kr/upload/store/2024/08/[4418]_20240821083929_1rnh3.jpeg",
-                "https://www.starbucks.co.kr/upload/store/2024/08/[4418]_20240821083942_mn1vr.jpg",
-                "https://www.starbucks.co.kr/upload/store/2024/08/[4418]_20240821084007_8ts1c.jpg",
-                "https://www.starbucks.co.kr/upload/store/2024/08/[4418]_20240821084020_owrr4.jpg",
-                "https://www.starbucks.co.kr/upload/store/2024/08/[4418]_20240821084030_r7nmy.jpg",
-                "https://www.starbucks.co.kr/upload/store/2024/08/[4418]_20240821084040_cy619.jpg",
-                "https://www.starbucks.co.kr/upload/store/2024/08/[4418]_20240821084129_x2yaw.jpg",
-                "https://www.starbucks.co.kr/upload/store/2024/08/[4418]_20240821084147_hrvg0.jpg"
+                "https://www.starbucks.co.kr/upload/store/2026/11/4418_20261118035049_ak5o8.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4418_20261118035142_8ctv2.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4418_20261118035158_waezp.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4418_20261118035221_8oow1.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4418_20261118035227_8lob5.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4418_20261118035234_u0dw9.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4418_20261119113133_6zlmh.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4418_20261119113204_di7fl.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4418_20261118035241_vtr3e.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-21:30",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "T01",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T63",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -610,6 +969,8 @@
             "parking": "1. 주차가능\n2. 주차장 위치 - 매장 전면\n3. 주차가능 대수 - 8대\n4. 주차조건 - 스타벅스 이용 고객님에 한해 무료 주차(2시간이내)",
             "directions": "서청주IC - 청주터미널 방면 대로변에 위치",
             "phone": "1522-3232",
+            "latitude": "36.63846817214713",
+            "longitude": "127.42220277220897",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -632,13 +993,35 @@
                 "https://www.starbucks.co.kr/upload/store/2026/01/3783_20260127010837_hibfk.jpg"
             ],
             "hours": [
-                "16일 월요일 06:30-22:00",
-                "17일 화요일 06:30-22:00",
-                "18일 수요일 06:30-22:00",
-                "19일 목요일 06:30-22:00",
-                "20일 금요일 06:30-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 06:30-21:30",
+                "17일 목요일 06:30-21:30",
+                "18일 금요일 06:30-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 06:30-21:30",
+                "22일 화요일 06:30-21:30"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T01",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "Z9999"
             ]
         },
         {
@@ -650,6 +1033,8 @@
             "parking": "1. 주차가능\n2. 주차장 위치 - 매장 전면\n3. 주차가능 대수 - 15대\n4. 주차조건 - 1만원이상 구입시 1만원당  1시간 무료 (일 최대 4시간 30분 가능),  무료회차  30분(이후 10분당 500원),  카드결제만 가능(현금 불가)",
             "directions": "오송역에서 오송생명과학산업단지 방면 만수교차로에 위치",
             "phone": "1522-3232",
+            "latitude": "36.6298029985572",
+            "longitude": "127.333262487003",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -673,13 +1058,34 @@
                 "https://www.starbucks.co.kr/upload/store/2023/10/[3490]_20231009085015_2c0sj.jpg"
             ],
             "hours": [
-                "16일 월요일 06:30-22:00",
-                "17일 화요일 06:30-22:00",
-                "18일 수요일 06:30-22:00",
-                "19일 목요일 06:30-22:00",
-                "20일 금요일 06:30-22:00",
-                "21일 토요일 06:30-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 06:30-22:00",
+                "17일 목요일 06:30-22:00",
+                "18일 금요일 06:30-22:00",
+                "19일 토요일 06:30-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 06:30-22:00",
+                "22일 화요일 06:30-22:00"
+            ],
+            "theme_codes": [
+                "P90",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T64",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -691,6 +1097,8 @@
             "parking": "1. 주차가능\n2. 주차장 위치 - 매장 전면\n3. 주차가능대수 - 5대\n4. 주차조건 - 스타벅스 이용 고객님에 한해 무료(2시간이내)",
             "directions": "청주농수산물 시장방향 동명주유소 우측 위치",
             "phone": "1522-3232",
+            "latitude": "36.6467676117862",
+            "longitude": "127.46456124364",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -711,13 +1119,36 @@
                 "https://www.starbucks.co.kr/upload/store/2025/03/[3165]_20250317115609_p6083.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-21:30",
+                "17일 목요일 07:00-21:30",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 07:00-21:30",
+                "22일 화요일 07:00-21:30"
+            ],
+            "theme_codes": [
+                "P04",
+                "T01",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T63",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -729,6 +1160,8 @@
             "parking": "1. 주차 불가능",
             "directions": "청주 고속 터미널 건너편(시외버스 터미널 대각선 방향) \n하이마트 건너편(베스킨라빈스 옆) 1층.",
             "phone": "1522-3232",
+            "latitude": "36.62536591601303",
+            "longitude": "127.42971119306195",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -750,13 +1183,32 @@
                 "https://www.starbucks.co.kr/upload/store/2024/04/[9943]_20240421024644_3zl0l.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:30-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:30-22:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T05",
+                "T08",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T43",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -768,6 +1220,8 @@
             "parking": "1. 주차가능\n2. 주차장 위치 -지웰시티몰 지하주차장\n3 . 주차가능대수 - 100대이상\n4. 주차조건 - 매장내 테블릿 PC에 차량 번호 등록(2시간)_금액 무관",
             "directions": "대농지구내 주상복합 지웰시티몰 상가 1층",
             "phone": "1522-3232",
+            "latitude": "36.6436572793558",
+            "longitude": "127.427019965029",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -790,13 +1244,35 @@
                 "https://www.starbucks.co.kr/upload/store/2023/01/[9555]_20230105012654_us7lm.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:30-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:30-22:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T34",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T64",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -808,6 +1284,8 @@
             "parking": "1. 주차가능\n2. 주차장 위치 - 현대백화점 주차장(지상1F/ 지하2F~3F)\n3. 주차가능대수 - 100대이상\n4. 주차조건 - 매장내 테블릿 PC에 차량 번호 등록(1시간)_금액 무관",
             "directions": "현대백화점 충청점 U-Plex 지하 1층 위치\n# 휴점일: 현대백화점 충청점 휴점일과 동일합니다\n",
             "phone": "1522-3232",
+            "latitude": "36.644407",
+            "longitude": "127.426305",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -827,13 +1305,33 @@
                 "https://www.starbucks.co.kr/upload/store/2023/07/[9732]_20230701111657_hjfx7.jpg"
             ],
             "hours": [
-                "16일 월요일 10:30-20:00",
-                "17일 화요일 10:30-20:00",
-                "18일 수요일 10:30-20:00",
-                "19일 목요일 10:30-20:00",
-                "20일 금요일 10:30-20:30",
-                "21일 토요일 10:30-20:30",
-                "22일 일요일 10:30-20:30"
+                "16일 수요일 10:30-20:00",
+                "17일 목요일 10:30-20:00",
+                "18일 금요일 10:30-20:30",
+                "19일 토요일 10:30-20:30",
+                "20일 일요일 10:30-20:30",
+                "21일 월요일 10:30-20:00",
+                "22일 화요일 10:30-20:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P40",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T34",
+                "T36",
+                "T51",
+                "T56",
+                "T60",
+                "T64",
+                "T65",
+                "T69",
+                "WHCROAD"
             ]
         },
         {
@@ -845,6 +1343,8 @@
             "parking": "1. 주차가능\n2. 주차장 위치 - 매장 건물내 지하주차장\n3. 주차가능대수 - 100대이상\n4. 주차조건 - 매장 이용 금액 10,000원 이상 결제시 1시간 / 30,000원 이상 결제시 2시간 / 50,000원 이상 결제시 3시간 적용가능 (주차 등록시 영수증 지참 필요)/ 영수증 1장당 1대만 가능",
             "directions": "청주시외 버스 터미널 건너편에 위치한 롯데마트 청주점 내에 위치\n(메가폴리스 1층)",
             "phone": "1522-3232",
+            "latitude": "36.6263676178251",
+            "longitude": "127.432425090508",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -867,13 +1367,33 @@
                 "https://www.starbucks.co.kr/upload/store/2023/01/[9607]_20230108061645_pyoox.jpg"
             ],
             "hours": [
-                "16일 월요일 07:30-22:00",
-                "17일 화요일 07:30-22:00",
-                "18일 수요일 07:30-22:00",
-                "19일 목요일 07:30-22:00",
-                "20일 금요일 07:30-22:00",
-                "21일 토요일 07:30-22:00",
-                "22일 일요일 07:30-22:00"
+                "16일 수요일 07:30-22:00",
+                "17일 목요일 07:30-22:00",
+                "18일 금요일 07:30-22:00",
+                "19일 토요일 07:30-22:00",
+                "20일 일요일 07:30-22:00",
+                "21일 월요일 07:30-22:00",
+                "22일 화요일 07:30-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P60",
+                "P90",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T36",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -885,6 +1405,8 @@
             "parking": "1.주차가능\n2. 주차위치 : 지하 커넥트현대  용주차장\n3. 주차가능대수 : 300대이상\n4. 주차조건 : 스타벅스 결제금액 3만원 이상 2시간 무료 (최대 중복 할인 5시간)\n5. 주차 정산 요금 방법 : 파트너에게 주차 등록 요청 ",
             "directions": "NC백화점 옆 청주센트럴시티 1층, 커넥트현대 G층에 위치해 있습니다. ",
             "phone": "1522-3232",
+            "latitude": "36.62681647013941",
+            "longitude": "127.43040960985655",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -907,13 +1429,32 @@
                 "https://www.starbucks.co.kr/upload/store/2025/06/4674_20250623053356_lsr82.jpg"
             ],
             "hours": [
-                "16일 월요일 10:30-21:00",
-                "17일 화요일 10:30-21:00",
-                "18일 수요일 10:30-21:00",
-                "19일 목요일 10:30-21:00",
-                "20일 금요일 10:30-21:00",
-                "21일 토요일 10:30-21:00",
-                "22일 일요일 10:30-21:00"
+                "16일 수요일 10:30-21:00",
+                "17일 목요일 10:30-21:00",
+                "18일 금요일 10:30-21:00",
+                "19일 토요일 10:30-21:00",
+                "20일 일요일 10:30-21:00",
+                "21일 월요일 10:30-21:00",
+                "22일 화요일 10:30-21:00"
+            ],
+            "theme_codes": [
+                "P40",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T51",
+                "T56",
+                "T60",
+                "T63",
+                "T65",
+                "T69",
+                "WHCROAD"
             ]
         },
         {
@@ -925,6 +1466,8 @@
             "parking": "1. 주차가능\n2. 주차장 위치 - 매장 전면\n3. 주차가능 대수 - 10대\n4. 주차조건 - 1만원이상 구입시 1만원당  1시간 무료 (일 최대 4시간 가능),  무료회차  30분(이후 10분당 500원),  카드결제만 가능(현금 불가)",
             "directions": "만수교차로에서 오송생명과학단지, 충북경제자유구역청 방면 650m 거리 대로변에 위치",
             "phone": "1522-3232",
+            "latitude": "36.6326194371358",
+            "longitude": "127.327235829116",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -949,13 +1492,37 @@
                 "https://www.starbucks.co.kr/upload/store/2026/07/4236_20260727080445_oaugm.jpg"
             ],
             "hours": [
-                "16일 월요일 06:30-22:00",
-                "17일 화요일 06:30-22:00",
-                "18일 수요일 06:30-22:00",
-                "19일 목요일 06:30-22:00",
-                "20일 금요일 06:30-22:00",
-                "21일 토요일 06:30-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 06:30-21:30",
+                "17일 목요일 06:30-21:30",
+                "18일 금요일 06:30-21:30",
+                "19일 토요일 06:30-21:30",
+                "20일 일요일 07:00-21:30",
+                "21일 월요일 06:30-21:30",
+                "22일 화요일 06:30-21:30"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T64",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -967,6 +1534,8 @@
             "parking": "1. 주차가능\n2 주차장위치 - 입점건물 지하 1~2층\n3. 주차가능대수- 115대\n4. 주차조건 - 스타벅스 이용 고객님에 한해 무료(3시간이내) , 매장내 테블릿 PC에 차량 번호 등록(3시간)_금액 무관",
             "directions": "청주 가로수 도서관 맞은편 대로변에 위치",
             "phone": "1522-3232",
+            "latitude": "36.61781159214528",
+            "longitude": "127.42924727083607",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -988,13 +1557,36 @@
                 "https://www.starbucks.co.kr/upload/store/2026/09/4430_20260929034421_8s1ia.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-21:30",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -1006,6 +1598,8 @@
             "parking": "1. 주차가능\n2. 주차장 위치 - 건물내 뒷편\n3. 주차가능대수 - 10대\n4. 주차조건 - 스타벅스 이용 고객님에 한해 무료(2시간이내)",
             "directions": "충북 청주시 흥덕구 대농로 52, 1층",
             "phone": "1522-3232",
+            "latitude": "36.64165478986967",
+            "longitude": "127.42819980926556",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -1025,13 +1619,34 @@
                 "https://www.starbucks.co.kr/upload/store/2022/02/[4013]_20220215030754_ppwbh.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:30-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:30-22:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "Z9999"
             ]
         },
         {
@@ -1043,6 +1658,8 @@
             "parking": "1. 주차대수 : 49대\n2. 주차장 위치: 건물내 지하\n3. 구매고객 2시간무료\n4. 회차30분무료\n5. 기본요금 3,000원 / 추가10분당 500원/ 1일 최대 요금 50,000원 (주차문의1544-7116)",
             "directions": "오송메디프라자 빌딩 1층, 인근 버스 정류장 (바이오폴리스B2지구)",
             "phone": "1522-3232",
+            "latitude": "36.61982360804547",
+            "longitude": "127.3152298025801",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -1064,13 +1681,34 @@
                 "https://www.starbucks.co.kr/upload/store/2024/10/[4540]_20241022100044_9r5vl.jpg"
             ],
             "hours": [
-                "16일 월요일 06:30-22:00",
-                "17일 화요일 06:30-22:00",
-                "18일 수요일 06:30-22:00",
-                "19일 목요일 06:30-22:00",
-                "20일 금요일 06:30-22:00",
-                "21일 토요일 06:30-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 06:30-22:00",
+                "17일 목요일 06:30-22:00",
+                "18일 금요일 06:30-22:00",
+                "19일 토요일 06:30-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 06:30-22:00",
+                "22일 화요일 06:30-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -1082,6 +1720,8 @@
             "parking": "1.주차가능\n2.주차장위치-입점건물 2~4층\n3.주차가능대수-500대 이상\n4.주차조건-조건부 무료 (영수증 지참시, 2시간 무료주차)\n5.주차정산방법-출차시 주차 정산기에서 정산 진행",
             "directions": "이마트 청주점 1층 주출입문 앞",
             "phone": "1522-3232",
+            "latitude": "36.6011458",
+            "longitude": "127.4746811",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -1102,13 +1742,34 @@
                 "https://www.starbucks.co.kr/upload/store/2023/10/[3885]_20231031033534_viw1i.jpg"
             ],
             "hours": [
-                "16일 월요일 10:00-21:00",
-                "17일 화요일 10:00-21:00",
-                "18일 수요일 10:00-21:00",
-                "19일 목요일 10:00-21:00",
-                "20일 금요일 10:00-21:30",
-                "21일 토요일 10:00-21:30",
-                "22일 일요일 10:00-21:00"
+                "16일 수요일 10:00-21:00",
+                "17일 목요일 10:00-21:00",
+                "18일 금요일 10:00-21:30",
+                "19일 토요일 10:00-21:30",
+                "20일 일요일 10:00-21:00",
+                "21일 월요일 10:00-21:00",
+                "22일 화요일 10:00-21:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P40",
+                "P90",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD"
             ]
         },
         {
@@ -1117,9 +1778,11 @@
             "name": "청주사직DT",
             "description": "스타벅스 커피와 어디든 떠날 수 있는 곳, 청주의 중심에 위치한 청주사직DT점 입니다.",
             "address": "충청북도 청주시 서원구 사직대로 302 (사직동)",
-            "parking": "1.주차가능\n2.주차장위치-매장 후면\n3.주차가능대수- (장애인 2대 포함) 24대\n4.주차조건-: 10분당 500원, 기본 30분 무료, 1만원 미만 1시간지원, 1만원 이상 2시간 지원",
+            "parking": "1.주차가능\n2.주차장위치-매장 후면\n3.주차가능대수- (장애인 2대 포함) 22대\n4.주차조건-: 10분당 500원, 기본 30분 무료, 1만원 미만 1시간지원, 1만원 이상 2시간 지원, 최대 4시간",
             "directions": "사직사거리에서 충청북도청 방면  200m 거리에 위치",
             "phone": "1522-3232",
+            "latitude": "36.63590622855546",
+            "longitude": "127.48115614147971",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -1142,13 +1805,35 @@
                 "https://www.starbucks.co.kr/upload/store/2022/12/[3616]_20221211061011_ap1wq.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T01",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -1160,6 +1845,8 @@
             "parking": "1. 주차가능\n2. 주차장 위치 - 건물 뒤 안김빌딩 야외주차장 및 지하 주차장\n3. 주차가능대수 - 야외주차장(38대), 지하주차장(20대)\n4. 주차조건 - 10분 회차/2만원 미만 1시간 할인(최대1대) / 2만원 이상 2시간 할인(최대 2대) / 추가요금 30분당 1천원",
             "directions": "안김빌딩 1층 (모태안 여성병원에서 KBS 방향으로 200m 직진)",
             "phone": "1522-3232",
+            "latitude": "36.6176114",
+            "longitude": "127.44608549999998",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -1181,13 +1868,35 @@
                 "https://www.starbucks.co.kr/upload/store/2026/07/3164_20260714112156_biipr.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "T02",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -1199,6 +1908,8 @@
             "parking": "1. 주차불가능 (인근에  유료공영주차장 있음)",
             "directions": "충대중문 입구 삼거리에서 정문 방향으로 내려가는 길 50m 지점에 위치 (투썸플레이스/뚜레주르 맞은편)\n",
             "phone": "1522-3232",
+            "latitude": "36.633965",
+            "longitude": "127.459715",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -1220,13 +1931,35 @@
                 "https://www.starbucks.co.kr/upload/store/2023/02/[9746]_20230208111753_oxn8b.jpg"
             ],
             "hours": [
-                "16일 월요일 08:00-22:00",
-                "17일 화요일 08:00-22:00",
-                "18일 수요일 08:00-22:00",
-                "19일 목요일 08:00-22:00",
-                "20일 금요일 08:00-22:00",
-                "21일 토요일 08:00-22:00",
-                "22일 일요일 08:00-22:00"
+                "16일 수요일 08:00-22:00",
+                "17일 목요일 08:00-22:00",
+                "18일 금요일 08:00-22:00",
+                "19일 토요일 08:00-22:00",
+                "20일 일요일 08:00-22:00",
+                "21일 월요일 08:00-22:00",
+                "22일 화요일 08:00-22:00"
+            ],
+            "theme_codes": [
+                "P03",
+                "P04",
+                "P20",
+                "T05",
+                "T08",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T64",
+                "T65",
+                "T69",
+                "T71",
+                "Z9999"
             ]
         },
         {
@@ -1238,6 +1971,8 @@
             "parking": "1. 주차가능\n2. 주차장 위치 - 지상 주차타워, 지하 주차장\n3. 주차가능대수 - 100대이상\n4. 주차조건 - 병원 주차 이용 기준에 따라 요금 부과 (스타벅스 이용객 별도 주차지원 없음), 진료예약 2시간 무료, 외래진료4시간 무료",
             "directions": "충북대학교병원 통합로비 2층",
             "phone": "1522-3232",
+            "latitude": "36.62393852300332",
+            "longitude": "127.46140013915277",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -1255,13 +1990,33 @@
                 "https://www.starbucks.co.kr/upload/store/2024/07/[4559]_20240703111216_l5pbe.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-19:00",
-                "17일 화요일 07:00-19:00",
-                "18일 수요일 07:00-19:00",
-                "19일 목요일 07:00-19:00",
-                "20일 금요일 07:00-19:00",
-                "21일 토요일 09:00-17:00",
-                "22일 일요일 09:00-17:00"
+                "16일 수요일 07:00-19:00",
+                "17일 목요일 07:00-19:00",
+                "18일 금요일 07:00-19:00",
+                "19일 토요일 09:00-17:00",
+                "20일 일요일 09:00-17:00",
+                "21일 월요일 07:00-19:00",
+                "22일 화요일 07:00-19:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P70",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T51",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "WHCROAD"
             ]
         },
         {
@@ -1273,6 +2028,8 @@
             "parking": "1.주차가능\n2.주차장위치-매장후면\n3.주차가능대수-49대(장애인주차구역 3대)\n4. 주차조건 - 구매시 1시간 30분 무료(이후 10분당 500원) , 1만원이상 구입시 1만원당  1시간  추가 무료 (일 최대 4시간 30분),  카드결제만 가능(현금 불가))",
             "directions": "분평 주공5단지 아파트 맞은편 대로변에 위치\n",
             "phone": "1522-3232",
+            "latitude": "36.605664",
+            "longitude": "127.494821",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -1294,13 +2051,34 @@
                 "https://www.starbucks.co.kr/upload/store/2021/12/[3989]_20211211111836_gjqox.jpg"
             ],
             "hours": [
-                "16일 월요일 06:30-22:00",
-                "17일 화요일 06:30-22:00",
-                "18일 수요일 06:30-22:00",
-                "19일 목요일 06:30-22:00",
-                "20일 금요일 06:30-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 06:30-22:00",
+                "17일 목요일 06:30-22:00",
+                "18일 금요일 06:30-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 06:30-22:00",
+                "22일 화요일 06:30-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T01",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T34",
+                "T36",
+                "T51",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -1312,6 +2090,8 @@
             "parking": "1. 주차가능\n2. 주차장 위치 - 건물후면  2-3F\n3. 주차가능대수 - 39대\n4. 주차조건 - 무료",
             "directions": "IBK 기업은행 청주산남점 1층 건물 위치",
             "phone": "1522-3232",
+            "latitude": "36.6116497575767",
+            "longitude": "127.470442290147",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -1331,13 +2111,32 @@
                 "https://www.starbucks.co.kr/upload/store/2026/09/4837_20260921104522_ot4bp.jpg"
             ],
             "hours": [
-                "16일 월요일 07:30-22:00",
-                "17일 화요일 07:30-22:00",
-                "18일 수요일 07:30-22:00",
-                "19일 목요일 07:30-22:00",
-                "20일 금요일 07:30-22:00",
-                "21일 토요일 07:30-22:00",
-                "22일 일요일 07:30-22:00"
+                "16일 수요일 07:30-21:30",
+                "17일 목요일 07:30-21:30",
+                "18일 금요일 07:30-22:00",
+                "19일 토요일 07:30-22:00",
+                "20일 일요일 07:30-21:30",
+                "21일 월요일 07:30-21:30",
+                "22일 화요일 07:30-21:30"
+            ],
+            "theme_codes": [
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T43",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -1349,6 +2148,8 @@
             "parking": "1. 주차가능\n2. 주차장 위치 - 충북대학교 캠퍼스내 지상 주차장\n3. 주차가능대수 - 100대이상\n4. 주차조건 - 교내 주차 이용 기준에 따라 요금 부과 (스타벅스 이용객 별도 주차지원 없음)",
             "directions": "충북대학교 캠퍼스 내 제1학생회관 1층",
             "phone": "1522-3232",
+            "latitude": "36.627594766636975",
+            "longitude": "127.45850672450436",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -1370,13 +2171,39 @@
                 "https://www.starbucks.co.kr/upload/store/2024/09/[4582]_20240909103415_flnbq.jpg"
             ],
             "hours": [
-                "16일 월요일 08:00-22:00",
-                "17일 화요일 08:00-22:00",
-                "18일 수요일 08:00-22:00",
-                "19일 목요일 08:00-22:00",
-                "20일 금요일 08:00-22:00",
-                "21일 토요일 08:00-20:00",
-                "22일 일요일 08:00-20:00"
+                "16일 수요일 08:00-22:00",
+                "17일 목요일 08:00-22:00",
+                "18일 금요일 08:00-22:00",
+                "19일 토요일 08:00-20:00",
+                "20일 일요일 08:00-20:00",
+                "21일 월요일 08:00-22:00",
+                "22일 화요일 08:00-22:00"
+            ],
+            "theme_codes": [
+                "P03",
+                "P04",
+                "P20",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T64",
+                "T65",
+                "T67",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -1388,6 +2215,8 @@
             "parking": "1. 주차가능\n2. 주차장 위치 - 청주북부오창터미널 맞은 편 중심상업1로 20 (LK트리플렉스2) 지하 1층\n3. 주차가능대수 - 50대이상\n4. 주차조건 - 스타벅스 이용 시 2시간 무료 적용 (일 최대 2시간), 무료 회차 10분 (이후 10분당 500원), 카드 결제만 가능 (현금 불가)",
             "directions": "홈플러스 오창점 옆 중심상업1로 20 (LK트리플렉스2) 1층",
             "phone": "1522-3232",
+            "latitude": "36.712751",
+            "longitude": "127.427283",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -1410,13 +2239,34 @@
                 "https://www.starbucks.co.kr/upload/store/2022/02/[3347]_20220203024221_chhae.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P90",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -1425,9 +2275,11 @@
             "name": "청주율량DT",
             "description": "충북지역 최초 Drive Thru ! 특별한 서비스를 경험할 수 있는 청주율량DT점입니다.",
             "address": "충청북도 청주시 청원구 충청대로107번길 8 (율량동)",
-            "parking": "1.주차가능\n2.주차장위치-매장전면\n3.주차가능대수-4대\n4.주차조건-무료",
+            "parking": "1.주차가능\n2.주차장위치-매장전면\n3.주차가능대수-4대\n4.주차조건-스타벅스 이용 고객님에 한해 무료(2시간이내)",
             "directions": "청주 엔포드 호텔  건너편",
             "phone": "1522-3232",
+            "latitude": "36.66623",
+            "longitude": "127.493207",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -1450,13 +2302,36 @@
                 "https://www.starbucks.co.kr/upload/store/2022/02/[3178]_20220223120924_358ko.jpg"
             ],
             "hours": [
-                "16일 월요일 06:30-22:00",
-                "17일 화요일 06:30-22:00",
-                "18일 수요일 06:30-22:00",
-                "19일 목요일 06:30-22:00",
-                "20일 금요일 06:30-22:00",
-                "21일 토요일 06:30-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 06:30-22:00",
+                "17일 목요일 06:30-22:00",
+                "18일 금요일 06:30-22:00",
+                "19일 토요일 06:30-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 06:30-22:00",
+                "22일 화요일 06:30-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T01",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
@@ -1465,9 +2340,11 @@
             "name": "오창과학단지",
             "description": "오창 호수공원의 여유로운 풍경을 닮은 오창의 첫 번째 매장입니다.",
             "address": "충청북도 청주시 청원구 오창읍 과학산업2로 385 ",
-            "parking": "1. 주차가능\n2. 주차장 위치 - 건물 뒷편 주차장에 주차가능 ",
+            "parking": "1. 주차가능\n2. 주차장 위치 - 건물 뒷편 주차장에 주차가능 \n3.주차가능대수 - 9대\n4.주차조건 - 무료",
             "directions": "오창 호수공원 버스 정류장(오창 과학단지 종점방면) 맞은 편 ",
             "phone": "1522-3232",
+            "latitude": "36.716466",
+            "longitude": "127.423272",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -1490,17 +2367,94 @@
                 "https://www.starbucks.co.kr/upload/store/2023/01/[9812]_20230112055003_oygpy.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
             "number": 39,
+            "code": "4900",
+            "name": "스타필드빌리지청주",
+            "description": "따뜻하고 편안함이 가득한 스타필드빌리지청주점에서 남다른 여유를 즐겨보세요",
+            "address": "충청북도 청주시 청원구 충청대로 114 (율량동) 1층 1137호",
+            "parking": "1.주차가능\n2.주차장위치 - 지상 , 지하 스타필드 이용객 주차장\n3.주차가능대수 - 100대 이상\n4.주차조건 - 몰 주차정산 요건에 따름 (10분 -500원 / 일 30,000원 , 쇼핑몰+이마트 영수증 중복 할인 가능)\n5.무료시간 할인 기준 구매 금액 : 2만원 이상~3만원 미만 1시간, 3만원 이상~5만원 미만 2시간, 5만원 이상~7만원 미만 3시간, 7만원 이상~10만원 미만 4시간",
+            "directions": "스타필드빌리지청주점  1층 북그라운드 뒤편에  위치",
+            "phone": "1522-3232",
+            "latitude": "36.6665827310929",
+            "longitude": "127.49437839080586",
+            "services": [
+                "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
+                "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
+                "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
+                "https://image.istarbucks.co.kr/upload/common/img/icon/icon23.png"
+            ],
+            "facilities": [
+                "https://image.istarbucks.co.kr/upload/common/img/icon/icon19.png"
+            ],
+            "images": [
+                "https://www.starbucks.co.kr/upload/store/2026/12/4900_20261215073016_ch8be.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/12/4900_20261215073025_ypecy.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/12/4900_20261215073804_bm7s3.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/12/4900_20261215073719_lekqd.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/12/4900_20261215073813_k0smn.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/12/4900_20261215073820_ozw84.jpg"
+            ],
+            "hours": [
+                "16일 수요일 00:00-00:00",
+                "17일 목요일 11:00-16:00",
+                "18일 금요일 10:00-22:00",
+                "19일 토요일 10:00-22:00",
+                "20일 일요일 10:00-22:00",
+                "21일 월요일 10:00-22:00",
+                "22일 화요일 10:00-22:00"
+            ],
+            "theme_codes": [
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T51",
+                "T56",
+                "T60",
+                "T69",
+                "T75",
+                "WHCROAD"
+            ]
+        },
+        {
+            "number": 40,
             "code": "4447",
             "name": "청주주성",
             "description": "도심 속 힐링 스팟,  바쁜 일상 속 청주주성점에서 여유로운 커피 한 잔을 즐겨보세요",
@@ -1508,6 +2462,8 @@
             "parking": "1.주차가능\n2.주차장위치-매장전면\n3.주차가능대수-3대\n4.주차조건-무료",
             "directions": "GS 더프레시 건물 뒷편  단독 건물 위치 ",
             "phone": "1522-3232",
+            "latitude": "36.671428",
+            "longitude": "127.496933",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -1530,24 +2486,49 @@
                 "https://www.starbucks.co.kr/upload/store/2024/02/[4447]_20240227062530_575we.jpg"
             ],
             "hours": [
-                "16일 월요일 07:30-22:00",
-                "17일 화요일 07:30-22:00",
-                "18일 수요일 07:30-22:00",
-                "19일 목요일 07:30-22:00",
-                "20일 금요일 07:30-22:00",
-                "21일 토요일 07:30-22:00",
-                "22일 일요일 07:30-22:00"
+                "16일 수요일 07:30-22:00",
+                "17일 목요일 07:30-22:00",
+                "18일 금요일 07:30-22:00",
+                "19일 토요일 07:30-22:00",
+                "20일 일요일 07:30-22:00",
+                "21일 월요일 07:30-22:00",
+                "22일 화요일 07:30-22:00"
+            ],
+            "theme_codes": [
+                "P03",
+                "P04",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
-            "number": 40,
+            "number": 41,
             "code": "4564",
             "name": "오창2산단",
             "description": "도심 속의 힐링 공간",
             "address": "충청북도 청주시 청원구 오창읍 2산단로 114 오창읍 2산단로 114",
-            "parking": "1. 주차가능\n2. 주차장 위치 - 건물 뒷편 주차장 4대  주차가능 ",
+            "parking": "1.주차가능\n2.주차장위치-건물 뒷편 주차장 \n3.주차가능대수-4대\n4.주차조건-무료",
             "directions": "오창2산단로 청주청원경찰서 오창지구대 건너편 건물 1층 위치",
             "phone": "1522-3232",
+            "latitude": "36.732083958975075",
+            "longitude": "127.4497792617198",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon22.png",
@@ -1567,24 +2548,48 @@
                 "https://www.starbucks.co.kr/upload/store/2024/09/[4564]_20240909105207_f0ouq.jpg"
             ],
             "hours": [
-                "16일 월요일 07:30-21:00",
-                "17일 화요일 07:30-21:00",
-                "18일 수요일 07:30-21:00",
-                "19일 목요일 07:30-21:00",
-                "20일 금요일 07:30-21:00",
-                "21일 토요일 07:30-21:00",
-                "22일 일요일 07:30-21:00"
+                "16일 수요일 07:30-21:00",
+                "17일 목요일 07:30-21:00",
+                "18일 금요일 07:30-21:00",
+                "19일 토요일 07:30-21:00",
+                "20일 일요일 07:30-21:00",
+                "21일 월요일 07:30-21:00",
+                "22일 화요일 07:30-21:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T05",
+                "T08",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T63",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD"
             ]
         },
         {
-            "number": 41,
+            "number": 42,
             "code": "4603",
             "name": "충북진천DT",
             "description": "진천읍 문화로에 새로운 쉼터가 생겼습니다. 따뜻한 햇살이 들어오는 창가, 향긋한 커피 향, 여유로운 음악이 함께하는 테라스 공간을 경험해보세요. ",
             "address": "충청북도 진천군 진천읍 문화로 265 ",
-            "parking": "1. 매장전면 주차가능\n2. 주차가능대수 : 20대(장애인 주차구역 1대 포함)\n3. 무료주차",
+            "parking": "1. 주차가능\n2. 주차장 위치 : 매장 전면 주차가능 (하방 주차장 무료 이용가능)\n3. 주차가능대수 : 26대(장애인 주차구역 1대 포함)\n4. 무료주차",
             "directions": "생거진천 종합사회복지관 신호등 맞은편에서 성석사거리 방면 250m 위치 (진천교 맞은편)\n'배달의 민족'으로 집과 사무실에서도 스타벅스를 즐겨보세요~",
             "phone": "1522-3232",
+            "latitude": "36.8630515727968",
+            "longitude": "127.440471420387",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -1599,34 +2604,60 @@
             ],
             "images": [
                 "https://www.starbucks.co.kr/upload/store/2026/03/4603_20260310063919_hthod.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4603_20261116023837_8kxgv.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/03/4603_20260310063948_ohhyq.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/03/4603_20260309081742_h39ha.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/02/4603_20260212073141_1edlx.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/02/4603_20260212073150_0web9.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/02/4603_20260212073159_meh89.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/03/4603_20260309081735_hi8a9.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/03/4603_20260309081729_d3fa2.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/02/4603_20260212073418_uypfe.jpg",
-                "https://www.starbucks.co.kr/upload/store/2026/03/4603_20260310063948_ohhyq.jpg"
+                "https://www.starbucks.co.kr/upload/store/2026/02/4603_20260212073418_uypfe.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T01",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "WHCROAD",
+                "Z9999"
             ]
         },
         {
-            "number": 42,
+            "number": 43,
             "code": "4269",
             "name": "충북혁신덕산",
             "description": "바쁜 일상속 여유로운 한잔의 커피를 느낄 수 있는 충북혁신덕산점 입니다.",
             "address": "충청북도 진천군 덕산읍 연미1길 11 ",
-            "parking": "매장내 주차장 보유(17대 가능)",
+            "parking": "1. 매장후면 주차가능\n2. 주차가능대수 : 17대(장애인 주차구역 1대 포함)\n3. 무료주차",
             "directions": "덕산생활지원센터 맞은편, 덕산대화공원 맞은편 위치",
             "phone": "1522-3232",
+            "latitude": "36.89956581505604",
+            "longitude": "127.52942665688186",
             "services": [
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon04.png",
                 "https://image.istarbucks.co.kr/upload/common/img/icon/icon20.png",
@@ -1641,21 +2672,44 @@
             ],
             "images": [
                 "https://www.starbucks.co.kr/upload/store/2023/05/[4269]_20230503080006_6vukl.jpg",
-                "https://www.starbucks.co.kr/upload/store/2023/05/[4269]_20230502055404_wtnu1.jpg",
-                "https://www.starbucks.co.kr/upload/store/2023/05/[4269]_20230502055409_lpz8c.jpg",
-                "https://www.starbucks.co.kr/upload/store/2023/05/[4269]_20230502055414_u3icf.jpg",
-                "https://www.starbucks.co.kr/upload/store/2023/05/[4269]_20230502055418_sl2ua.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4269_20261121075911_ejbst.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4269_20261122050745_z4ong.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4269_20261122050810_wprvk.jpg",
+                "https://www.starbucks.co.kr/upload/store/2026/11/4269_20261122050826_j7htx.jpg",
                 "https://www.starbucks.co.kr/upload/store/2023/05/[4269]_20230502055315_hqwv0.jpg",
                 "https://www.starbucks.co.kr/upload/store/2026/04/4269_20260430010114_g00n0.jpg"
             ],
             "hours": [
-                "16일 월요일 07:00-22:00",
-                "17일 화요일 07:00-22:00",
-                "18일 수요일 07:00-22:00",
-                "19일 목요일 07:00-22:00",
-                "20일 금요일 07:00-22:00",
-                "21일 토요일 07:00-22:00",
-                "22일 일요일 07:00-22:00"
+                "16일 수요일 07:00-22:00",
+                "17일 목요일 07:00-22:00",
+                "18일 금요일 07:00-22:00",
+                "19일 토요일 07:00-22:00",
+                "20일 일요일 07:00-22:00",
+                "21일 월요일 07:00-22:00",
+                "22일 화요일 07:00-22:00"
+            ],
+            "theme_codes": [
+                "P04",
+                "P90",
+                "T05",
+                "T08",
+                "T09",
+                "T16",
+                "T17",
+                "T20",
+                "T21",
+                "T30",
+                "T34",
+                "T36",
+                "T43",
+                "T51",
+                "T56",
+                "T60",
+                "T65",
+                "T69",
+                "T71",
+                "WHCROAD",
+                "Z9999"
             ]
         }
     ]

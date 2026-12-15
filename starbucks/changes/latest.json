@@ -1,11 +1,186 @@
 {
     "kind": "Korea Starbucks Store Changes",
-    "date": "2026-12-14",
+    "date": "2026-12-16",
     "stores_count": 2218,
-    "current_count": 2219,
-    "added_count": 17,
+    "current_count": 2223,
+    "added_count": 21,
     "removed_count": 16,
     "added": [
+        {
+            "id": "4904",
+            "name": "양양파르나스",
+            "address": "강원특별자치도 양양군 강현면 낙산사로 42 인스케이프 양양 by 파르나스",
+            "since": "2026-12-16",
+            "draft": {
+                "id": "4904",
+                "name": "양양파르나스",
+                "address": "강원특별자치도 양양군 강현면 낙산사로 42 인스케이프 양양 by 파르나스",
+                "directions": "인케이프 양양 바이 파르나스 건물 1층에 위치",
+                "description": "낙산사의 고즈넉함과 낙산해변의 아름다움을 한 곳에서 만날 수 있는 양양파르나스점 입니다.",
+                "lat": 38.1210266,
+                "lng": 128.6303283,
+                "type": [],
+                "opened": "2026-12-17",
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "해안가",
+                    "리조트"
+                ],
+                "parking": {
+                    "available": "주차불가능",
+                    "fee": null,
+                    "location": null,
+                    "spaces": null,
+                    "condition": null,
+                    "method": null,
+                    "payment": null,
+                    "memo": null,
+                    "raw": "주차 불가"
+                },
+                "images": [
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4904_20261214033730_et0p5.JPG"
+                ]
+            }
+        },
+        {
+            "id": "4900",
+            "name": "스타필드빌리지청주",
+            "address": "충청북도 청주시 청원구 충청대로 114 (율량동) 1층 1137호",
+            "since": "2026-12-16",
+            "draft": {
+                "id": "4900",
+                "name": "스타필드빌리지청주",
+                "address": "충청북도 청주시 청원구 충청대로 114 (율량동) 1층 1137호",
+                "directions": "스타필드빌리지청주점 1층 북그라운드 뒤편에 위치",
+                "description": "따뜻하고 편안함이 가득한 스타필드빌리지청주점에서 남다른 여유를 즐겨보세요",
+                "lat": 36.6665827,
+                "lng": 127.4943784,
+                "type": [],
+                "opened": "2026-12-17",
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "현금없는매장",
+                    "장애인편의시설"
+                ],
+                "parking": {
+                    "available": "주차가능",
+                    "fee": "유료",
+                    "location": "지상 , 지하 스타필드 이용객 주차장",
+                    "spaces": "100대 이상",
+                    "condition": null,
+                    "method": null,
+                    "payment": null,
+                    "memo": "몰 주차정산 요건에 따름 / 10분 -500원 / 일 30,000원 / 쇼핑몰+이마트 영수증 중복 할인 가능 / 무료시간 할인 기준 구매 금액 : 2만원 이상~3만원 미만 1시간, 3만원 이상~5만원 미만 2시간, 5만원 이상~7만원 미만 3시간, 7만원 이상~10만원 미만 4시간",
+                    "raw": "1.주차가능\n2.주차장위치 - 지상 , 지하 스타필드 이용객 주차장\n3.주차가능대수 - 100대 이상\n4.주차조건 - 몰 주차정산 요건에 따름 (10분 -500원 / 일 30,000원 , 쇼핑몰+이마트 영수증 중복 할인 가능)\n5.무료시간 할인 기준 구매 금액 : 2만원 이상~3만원 미만 1시간, 3만원 이상~5만원 미만 2시간, 5만원 이상~7만원 미만 3시간, 7만원 이상~10만원 미만 4시간"
+                },
+                "images": [
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4900_20261215073016_ch8be.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4900_20261215073025_ypecy.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4900_20261215073804_bm7s3.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4900_20261215073719_lekqd.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4900_20261215073813_k0smn.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4900_20261215073820_ozw84.jpg"
+                ]
+            }
+        },
+        {
+            "id": "4894",
+            "name": "서초그랑자이",
+            "address": "서울특별시 서초구 효령로 403 (서초동)",
+            "since": "2026-12-16",
+            "draft": {
+                "id": "4894",
+                "name": "서초그랑자이",
+                "address": "서울특별시 서초구 효령로 403 (서초동)",
+                "directions": "3호선·신분당선 양재(서초구청)역 2번 출구에서 약 864m / 도보 약 10분\n서초그랑자이 후문, 그랑자이몰 1층에 위치",
+                "description": "바쁜 일상 속 편리함과 여유를 함께 즐길 수 있는 스타벅스 서초그랑자이점입니다.",
+                "lat": 37.4890642,
+                "lng": 127.0277057,
+                "type": [
+                    "워크스루"
+                ],
+                "opened": "2026-12-18",
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "현금없는매장",
+                    "패스트서브"
+                ],
+                "parking": {
+                    "available": "주차가능",
+                    "fee": "조건부무료",
+                    "location": "입점건물 지하 2층",
+                    "spaces": "10대 이상",
+                    "condition": "1시간 무료",
+                    "method": null,
+                    "payment": null,
+                    "memo": null,
+                    "raw": "1. 주차가능\n2. 주차장 위치 - 입점건물 지하 2층\n3. 주차가능대수 - 10대 이상\n4. 주차조건 - 1시간 무료"
+                },
+                "images": [
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4894_20261215055731_ksl0n.png"
+                ]
+            }
+        },
+        {
+            "id": "4838",
+            "name": "밀양내이",
+            "address": "경상남도 밀양시 백민로 87 (내이동)",
+            "since": "2026-12-16",
+            "draft": {
+                "id": "4838",
+                "name": "밀양내이",
+                "address": "경상남도 밀양시 백민로 87 (내이동)",
+                "directions": "밀양시청역에서 도보3분,언양닭칼국수 옆.",
+                "description": "따뜻한 햇살과 향기로운 커피가 있는 아늑한 공간을 즐겨보세요",
+                "lat": 35.5002643,
+                "lng": 128.7459939,
+                "type": [],
+                "opened": "2026-12-17",
+                "scale": null,
+                "view": null,
+                "seats": null,
+                "smoking": "금지",
+                "pet": "금지",
+                "study": null,
+                "phone": "1522-3232",
+                "services": [
+                    "딜리버스",
+                    "장애인편의시설"
+                ],
+                "parking": {
+                    "available": "주차가능",
+                    "fee": "무료",
+                    "location": "매장 전면",
+                    "spaces": "2대",
+                    "condition": null,
+                    "method": null,
+                    "payment": null,
+                    "memo": "1, 주차가능",
+                    "raw": "1, 주차가능\n2. 주차장 위치 - 매장 전면\n3. 주차가능대수 - 2대\n4. 주차조건 - 무료"
+                },
+                "images": [
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4838_20261215032617_po99s.jpg"
+                ]
+            }
+        },
         {
             "id": "4818",
             "name": "부산교대역국제타워",
@@ -73,6 +248,7 @@
                 "phone": "1522-3232",
                 "services": [
                     "현금없는매장",
+                    "21시이후영업",
                     "패스트서브"
                 ],
                 "parking": {
@@ -156,6 +332,8 @@
                 "phone": "1522-3232",
                 "services": [
                     "현금없는매장",
+                    "딜리버스",
+                    "21시이후영업",
                     "패스트서브",
                     "대학가",
                     "병원",
@@ -174,7 +352,11 @@
                     "raw": "주차불가능"
                 },
                 "images": [
-                    "https://www.starbucks.co.kr/upload/store/2026/11/4896_20261124015441_1sne4.jpg"
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4896_20261215042509_0je7t.png",
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4896_20261215042546_d8yy2.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4896_20261215064715_1vuww.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4896_20261215064731_3lfvw.jpg",
+                    "https://www.starbucks.co.kr/upload/store/2026/12/4896_20261215064756_mojiw.jpg"
                 ]
             }
         },
@@ -834,55 +1016,55 @@
             "id": 4363,
             "name": "울산선암DT",
             "address": "울산광역시 남구 두왕로 140 (선암동)",
-            "since": "2026-12-14"
+            "since": "2026-12-16"
         },
         {
             "id": 4256,
             "name": "수원이목동DT",
             "address": "경기도 수원시 장안구 서부로 2272 (이목동)",
-            "since": "2026-12-14"
+            "since": "2026-12-16"
         },
         {
             "id": 4427,
             "name": "서여주IC DT",
             "address": "경기도 여주시 세종대왕면 중부대로 2685 (번도리)",
-            "since": "2026-12-14"
+            "since": "2026-12-16"
         },
         {
             "id": 4491,
             "name": "목포해안로",
             "address": "전남광주통합특별시 목포시 해안로 92 (서산동)",
-            "since": "2026-12-14"
+            "since": "2026-12-16"
         },
         {
             "id": 4091,
             "name": "더북한산",
             "address": "서울특별시 은평구 대서문길 24-11 (진관동)",
-            "since": "2026-12-14"
+            "since": "2026-12-16"
         },
         {
             "id": 3755,
             "name": "남양주삼패",
             "address": "경기도 남양주시 경강로 384 (삼패동)",
-            "since": "2026-12-14"
+            "since": "2026-12-16"
         },
         {
             "id": 4073,
             "name": "남부순환로방배DT",
             "address": "서울특별시 서초구 남부순환로 2230 (방배동)",
-            "since": "2026-12-14"
+            "since": "2026-12-16"
         },
         {
             "id": 4657,
             "name": "나주금성관",
             "address": "전남광주통합특별시 나주시 금성관길 4 (중앙동)",
-            "since": "2026-12-14"
+            "since": "2026-12-16"
         },
         {
             "id": 4395,
             "name": "계룡대실DT",
             "address": "충청남도 계룡시 계룡대로 239 (금암동)",
-            "since": "2026-12-14"
+            "since": "2026-12-16"
         },
         {
             "id": "3948",

@@ -1,18 +1,21 @@
 {
     "kind": "Korea Starbucks",
-    "date": "2026-12-14",
-    "total": 2219,
+    "date": "2026-12-16",
+    "total": 2223,
     "changed_regions": [
-        "busan"
+        "seoul",
+        "gangwon",
+        "gyeongnam",
+        "chungbuk"
     ],
     "regions": {
         "seoul": {
             "name": "서울",
             "region_code": "01",
-            "count": 712,
+            "count": 713,
             "previous_count": 712,
-            "diff": 0,
-            "changed": false
+            "diff": 1,
+            "changed": true
         },
         "gyeonggi": {
             "name": "경기",
@@ -42,9 +45,9 @@
             "name": "부산",
             "region_code": "05",
             "count": 147,
-            "previous_count": 146,
-            "diff": 1,
-            "changed": true
+            "previous_count": 147,
+            "diff": 0,
+            "changed": false
         },
         "ulsan": {
             "name": "울산",
@@ -65,18 +68,18 @@
         "gangwon": {
             "name": "강원",
             "region_code": "09",
-            "count": 45,
+            "count": 46,
             "previous_count": 45,
-            "diff": 0,
-            "changed": false
+            "diff": 1,
+            "changed": true
         },
         "gyeongnam": {
             "name": "경남",
             "region_code": "10",
-            "count": 84,
+            "count": 85,
             "previous_count": 84,
-            "diff": 0,
-            "changed": false
+            "diff": 1,
+            "changed": true
         },
         "gyeongbuk": {
             "name": "경북",
@@ -113,10 +116,10 @@
         "chungbuk": {
             "name": "충북",
             "region_code": "15",
-            "count": 42,
+            "count": 43,
             "previous_count": 42,
-            "diff": 0,
-            "changed": false
+            "diff": 1,
+            "changed": true
         },
         "jeju": {
             "name": "제주",
