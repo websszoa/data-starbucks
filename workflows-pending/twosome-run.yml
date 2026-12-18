@@ -1,0 +1,84 @@
+name: Weekly Twosome Collection
+
+on:
+  schedule:
+    # 매주 월요일 한국 시간 오전 8시 (UTC 일요일 23시)
+    # 같은 concurrency 그룹을 쓰는 스타벅스(오전 7시)·할리스(오전 7시 30분)와 겹치지 않게 30분 늦춘다.
+    - cron: "0 23 * * 0"
+  workflow_dispatch:
+
+# 스타벅스·할리스 수집과 같은 그룹으로 묶어 동시에 푸시하지 않도록 순서대로 실행한다.
+concurrency:
+  group: daily-starbucks-collection
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. 저장소 체크아웃
+      - uses: actions/checkout@v4
+
+      # 2. Python 설정
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: "3.x"
+
+      # 3. 매장 목록·상세 이미지 수집
+      #    출력: twosome/latest.json, twosome/{year}/twosome_{date}.json, twosome/stores.json(원본 형식)
+      #    일부 이미지 수집에 실패해도 모인 데이터는 저장하고, 커밋 단계도 계속 진행한다.
+      - name: Run Weekly Twosome Collection
+        continue-on-error: true
+        run: |
+          python twosome-stores.py
+
+      # 4. 원본(twosome/latest.json)을 스타벅스와 같은 표준 형식으로 다시 써서 twosome/stores.json 완성
+      #    변환에 실패하면 원본 형식이 남지 않도록 stores.json 을 되돌리고 워크플로를 실패로 남긴다.
+      - name: Build Standard Store File
+        if: ${{ !cancelled() }}
+        run: |
+          python twosome-standard.py || { git checkout -- twosome/stores.json 2>/dev/null || true; exit 1; }
+
+      # 5. 생성된 데이터 파일 커밋
+      - name: Commit changes
+        if: ${{ !cancelled() }}
+        run: |
+          git config --global user.email "webstoryboy@naver.com"
+          git config --global user.name "websseu"
+          git add twosome/
+          git commit -m "투썸 데이터 업데이트 - $(date +"%Y-%m-%d")" || echo "No changes to commit"
+
+      # 6. 변경사항 푸시
+      - name: Push changes
+        if: ${{ !cancelled() }}
+        uses: ad-m/github-push-action@master
+        with:
+          branch: "main"
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+
+      # 7. 오늘 자로 실제 갱신됐는지 확인
+      #    (사이트가 GitHub 서버를 막거나 구조가 바뀌어 아무것도 못 받은 경우를 워크플로 실패로 드러낸다)
+      - name: Check collection result
+        if: ${{ !cancelled() }}
+        run: |
+          python - <<'PY'
+          import json
+          import sys
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          today = datetime.now(ZoneInfo("Asia/Seoul")).strftime("%Y-%m-%d")
+          try:
+              with open("twosome/latest.json", encoding="utf-8") as file:
+                  data = json.load(file)
+          except Exception as error:
+              sys.exit(f"투썸 수집 결과가 없습니다: {error}")
+          if data.get("date") != today:
+              sys.exit(f"투썸 수집이 오늘 것이 아닙니다 (기준 {data.get('date')}, 오늘 {today})")
+          print(f"투썸 수집 확인: {data.get('count')}개 ({today})")
+          PY
