@@ -6,6 +6,8 @@
 - added   : 실제 목록에는 있는데 stores.json 에 없는 매장 (신규)
             draft 에 stores.json 과 같은 형식의 초안을 넣어 두므로 검토 후 복사해 쓰면 된다.
 - removed : stores.json 에는 있는데 실제 목록에서 사라진 매장 (폐점)
+            stores.json 에서 지우지 말고 "closed": "since 날짜" 를 붙이면 목록에서 빠진다.
+- reopened: stores.json 에 closed 가 붙어 있는데 실제 목록에 다시 나온 매장 (closed 확인 필요)
 - since   : 그 변화가 처음 확인된 날짜 (위치 스냅샷 기록 기준)
 
 stores.json 에 반영하면 다음 실행부터 목록에서 빠진다.
@@ -112,9 +114,15 @@ def main():
         })
 
     removed = []
+    reopened = []
     for store_id, item in managed_items.items():
         if store_id in current:
+            if item.get("closed"):
+                reopened.append({"id": store_id, "name": item.get("name"),
+                                 "address": item.get("address"), "closed": item["closed"]})
             continue
+        if item.get("closed"):
+            continue  # 폐점 처리 완료
         since = None
         for history in histories.values():
             since = missing_since(history, store_id)
@@ -133,19 +141,20 @@ def main():
     data = {
         "kind": "Korea Starbucks Store Changes",
         "date": today,
-        "stores_count": len(managed_items),   # stores.json 매장 수
+        "stores_count": sum(1 for item in managed_items.values() if not item.get("closed")),  # stores.json 영업 매장 수
         "current_count": len(current),        # 실제 영업 매장 수
         "added_count": len(added),
         "removed_count": len(removed),
         "added": added,
         "removed": removed,
+        "reopened": reopened,
     }
     output = DATA_DIR / "changes" / "latest.json"
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open("w", encoding="utf-8") as file:
         json.dump(data, file, ensure_ascii=False, indent=4)
         file.write("\n")
-    print(f"신규 {len(added)}개 / 폐점 {len(removed)}개 → {output.relative_to(ROOT)}", flush=True)
+    print(f"신규 {len(added)}개 / 폐점 {len(removed)}개 / 재개장 확인 {len(reopened)}개 → {output.relative_to(ROOT)}", flush=True)
 
 
 if __name__ == "__main__":

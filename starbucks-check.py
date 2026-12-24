@@ -8,7 +8,10 @@
 
 - 오류(exit 1) : 자동화 스크립트나 API 를 쓰는 쪽이 실패할 수 있는 문제
                  (JSON 문법, id 누락·중복, 항목 값의 자료형이 틀림)
-- 경고         : 동작에는 문제 없지만 확인이 필요한 것 (count 불일치, 모르는 항목 등)
+- 경고         : 동작에는 문제 없지만 확인이 필요한 것 (total·closed·count 불일치, 모르는 항목 등)
+
+폐점 매장은 지우지 않고 "closed": "YYYY-MM-DD"(폐점 확인일)를 붙여 둔다.
+최상위 total = 전체 매장 수, closed = 폐점 매장 수, count = 현재 영업 매장 수(total - closed)
 """
 
 import json
@@ -29,7 +32,8 @@ FIELDS = {
     "seats": (TEXT, NUMBER), "smoking": TEXT, "pet": TEXT,
     "study": (TEXT, TEXT_LIST), "phone": TEXT, "services": TEXT_LIST,
     "parking": ("object", TEXT_LIST),  # 예전: {available, fee, ...} / 새 형식: 문자열 배열
-    "images": TEXT_LIST, "space": TEXT_LIST,
+    "images": TEXT_LIST, "space": TEXT_LIST, "restroom": TEXT_LIST, "transport": TEXT_LIST,
+    "closed": TEXT,  # 폐점 확인일 (영업 중이면 없음)
 }
 REQUIRED = ("id", "name", "address")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -65,11 +69,15 @@ def check(path):
         return [f"JSON 문법 오류: {error.lineno}번째 줄 {error.colno}번째 칸 - {error.msg}"], [], {}
 
     if not isinstance(data, dict) or not isinstance(data.get("item"), list):
-        return ['최상위는 {"kind", "date", "count", "item": [...]} 형태여야 합니다.'], [], {}
+        return ['최상위는 {"kind", "date", "total", "closed", "count", "item": [...]} 형태여야 합니다.'], [], {}
 
     items = data["item"]
-    if data.get("count") != len(items):
-        warnings.append(f"count 가 {data.get('count')} 인데 실제 매장은 {len(items)}개입니다.")
+    closed_count = sum(1 for item in items if isinstance(item, dict) and item.get("closed"))
+    expected = {"total": len(items), "closed": closed_count, "count": len(items) - closed_count}
+    names = {"total": "전체", "closed": "폐점", "count": "현재 영업"}
+    for key, value in expected.items():
+        if data.get(key) != value:
+            warnings.append(f"{key} 가 {data.get(key)} 인데 실제 {names[key]} 매장은 {value}개입니다.")
     if not isinstance(data.get("date"), str) or not DATE.match(data["date"]):
         warnings.append(f"date 가 YYYY-MM-DD 형식이 아닙니다: {data.get('date')!r}")
 
@@ -99,13 +107,14 @@ def check(path):
             if not any(matches(value, k) for k in kinds):
                 errors.append(f"{label}: {key} 는 {describe(kind)} 이어야 합니다. 현재 값: {json.dumps(value, ensure_ascii=False)[:80]}")
 
-        opened = item.get("opened")
-        if isinstance(opened, str) and not DATE.match(opened):
-            warnings.append(f"{label}: opened 가 YYYY-MM-DD 형식이 아닙니다: {opened!r}")
+        for key in ("opened", "closed"):
+            value = item.get(key)
+            if isinstance(value, str) and not DATE.match(value):
+                warnings.append(f"{label}: {key} 가 YYYY-MM-DD 형식이 아닙니다: {value!r}")
         if isinstance(item.get("parking"), list) or "space" in item:
             new_format += 1
 
-    stats = {"total": len(items), "new_format": new_format}
+    stats = {"total": len(items), "closed": closed_count, "new_format": new_format}
     return errors, warnings, stats
 
 
@@ -117,7 +126,7 @@ def main():
     for message in errors:
         print(f"[오류] {message}")
     if stats:
-        print(f"매장 {stats['total']}개 / 새 형식 {stats['new_format']}개 / 오류 {len(errors)} / 경고 {len(warnings)}")
+        print(f"전체 {stats['total']}개 / 폐점 {stats['closed']}개 / 현재 {stats['total'] - stats['closed']}개 / 새 형식 {stats['new_format']}개 / 오류 {len(errors)} / 경고 {len(warnings)}")
     if errors:
         sys.exit(1)
     print("stores.json 검사 통과")
