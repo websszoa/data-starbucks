@@ -32,16 +32,10 @@ jobs:
         run: |
           python starbucks-daily.py
 
-      # 3-0. 직접 관리하는 stores.json 형식 검사 (실패해도 수집·커밋은 계속 진행하고 Actions 에 표시만 한다)
-      - name: Validate stores.json
-        if: ${{ !cancelled() }}
-        continue-on-error: true
-        run: |
-          python starbucks-check.py
-
       # 3-1. stores.json(직접 관리)과 비교해 신규·폐점 매장 기록
       #      (3단계에서 일부 매장이 실패해도 이후 단계는 실행해 그날 데이터를 저장한다)
       - name: Check Store Changes
+        id: changes
         if: ${{ !cancelled() }}
         run: |
           python starbucks-changes.py
@@ -69,6 +63,20 @@ jobs:
           to: ${{ secrets.MAIL_TO }}
           from: Starbucks Data <${{ secrets.MAIL_USERNAME }}>
           body: file://mail_body.txt
+
+      # 3-4. 신규 매장을 stores.json 에 추가 (메일이 먼저 나가도록 발송 뒤에 실행)
+      - name: Add New Stores
+        if: ${{ !cancelled() && steps.changes.outcome == 'success' }}
+        continue-on-error: true
+        run: |
+          python starbucks-add.py
+
+      # 3-5. 직접 관리하는 stores.json 형식 검사 (실패해도 수집·커밋은 계속 진행하고 Actions 에 표시만 한다)
+      - name: Validate stores.json
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: |
+          python starbucks-check.py
 
       # 4. 생성된 데이터 파일 커밋
       - name: Commit changes

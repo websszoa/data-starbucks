@@ -4,7 +4,8 @@
 
 출력: starbucks/changes/latest.json
 - added   : 실제 목록에는 있는데 stores.json 에 없는 매장 (신규)
-            draft 에 stores.json 과 같은 형식의 초안을 넣어 두므로 검토 후 복사해 쓰면 된다.
+            draft 에 stores.json 과 같은 형식의 초안을 넣어 두면 starbucks-add.py 가 stores.json 에 추가한다.
+            has_detail 이 false 면 상세 정보를 못 받은 것이라 자동으로 추가되지 않는다.
 - removed : stores.json 에는 있는데 실제 목록에서 사라진 매장 (폐점)
             stores.json 에서 지우지 말고 "closed": "since 날짜" 를 붙이면 목록에서 빠진다.
 - reopened: stores.json 에 closed 가 붙어 있는데 실제 목록에 다시 나온 매장 (closed 확인 필요)
@@ -110,6 +111,7 @@ def main():
             "name": location_item.get("name"),
             "address": location_item.get("address", "").strip(),
             "since": first_seen(histories[slug], code) or today,
+            "has_detail": detail is not None,
             "draft": draft,
         })
 

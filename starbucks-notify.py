@@ -79,6 +79,7 @@ def main():
     if new_added:
         lines.append(f"[신규 매장 {len(new_added)}개]")
         lines += [format_store(s) for s in new_added]
+        lines.append("※ stores.json 에 자동으로 추가됩니다. (상세 정보를 못 받은 매장은 제외)")
         lines.append("")
     if new_removed:
         lines.append(f"[사라진 매장 {len(new_removed)}개]")

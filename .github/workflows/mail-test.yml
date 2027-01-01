@@ -1,0 +1,40 @@
+name: Mail Test
+
+# 메일 설정(Secrets)이 맞는지 확인할 때 Actions 화면에서 직접 실행한다. 실패하면 빨간색으로 표시된다.
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Secrets
+        env:
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          missing=0
+          for name in MAIL_USERNAME MAIL_PASSWORD MAIL_TO; do
+            if [ -z "${!name}" ]; then
+              echo "::error::$name 이 등록되지 않았습니다."
+              missing=1
+            fi
+          done
+          exit $missing
+
+      # 발송 설정은 star-run.yml 과 같게 유지한다.
+      - name: Send Test Mail
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.naver.com
+          server_port: 465
+          secure: true
+          username: ${{ secrets.MAIL_USERNAME }}
+          password: ${{ secrets.MAIL_PASSWORD }}
+          subject: "[스타벅스] 메일 테스트"
+          to: ${{ secrets.MAIL_TO }}
+          from: Starbucks Data <${{ secrets.MAIL_USERNAME }}>
+          body: 이 메일이 보이면 스타벅스 매장 변동 알림 설정이 잘 된 것입니다.
